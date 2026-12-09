@@ -1,0 +1,100 @@
+[gd_resource type="Terrain3DAssets" format=3 uid="uid://bforestlibtex01"]
+
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground037_AlbedoHeight.png" id="alb_floor"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground037_NormalAORoughness.png" id="nrm_floor"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Moss001_AlbedoHeight.png" id="alb_moss"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Moss001_NormalAORoughness.png" id="nrm_moss"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Grass001_AlbedoHeight.png" id="alb_grass"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Grass001_NormalAORoughness.png" id="nrm_grass"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground033_AlbedoHeight.png" id="alb_soil"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground033_NormalAORoughness.png" id="nrm_soil"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground048_AlbedoHeight.png" id="alb_mud"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground048_NormalAORoughness.png" id="nrm_mud"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock023_AlbedoHeight.png" id="alb_granite"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock023_NormalAORoughness.png" id="nrm_granite"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock030_AlbedoHeight.png" id="alb_mossy"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock030_NormalAORoughness.png" id="nrm_mossy"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Snow001_AlbedoHeight.png" id="alb_snow"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Snow001_NormalAORoughness.png" id="nrm_snow"]
+
+[sub_resource type="Terrain3DTextureAsset" id="tex0"]
+name = "T0_ForestFloor"
+albedo_texture = ExtResource("alb_floor")
+normal_texture = ExtResource("nrm_floor")
+uv_scale = 0.1
+detiling_rotation = 0.25
+detiling_shift = 0.2
+roughness = 1.0
+
+[sub_resource type="Terrain3DTextureAsset" id="tex1"]
+name = "T1_Moss"
+id = 1
+albedo_texture = ExtResource("alb_moss")
+normal_texture = ExtResource("nrm_moss")
+uv_scale = 0.1
+detiling_rotation = 0.25
+detiling_shift = 0.2
+roughness = 1.0
+
+[sub_resource type="Terrain3DTextureAsset" id="tex2"]
+name = "T2_Grass"
+id = 2
+albedo_texture = ExtResource("alb_grass")
+normal_texture = ExtResource("nrm_grass")
+uv_scale = 0.055
+detiling_rotation = 0.45
+detiling_shift = 0.32
+roughness = 1.0
+
+[sub_resource type="Terrain3DTextureAsset" id="tex3"]
+name = "T3_DarkSoil"
+id = 3
+albedo_texture = ExtResource("alb_soil")
+normal_texture = ExtResource("nrm_soil")
+uv_scale = 0.1
+detiling_rotation = 0.25
+detiling_shift = 0.2
+roughness = 1.0
+
+[sub_resource type="Terrain3DTextureAsset" id="tex4"]
+name = "T4_Mud"
+id = 4
+albedo_texture = ExtResource("alb_mud")
+normal_texture = ExtResource("nrm_mud")
+uv_scale = 0.1
+detiling_rotation = 0.25
+detiling_shift = 0.2
+roughness = 1.0
+
+[sub_resource type="Terrain3DTextureAsset" id="tex5"]
+name = "T5_Granite"
+id = 5
+albedo_texture = ExtResource("alb_granite")
+normal_texture = ExtResource("nrm_granite")
+uv_scale = 0.1
+detiling_rotation = 0.2
+detiling_shift = 0.15
+roughness = 1.0
+
+[sub_resource type="Terrain3DTextureAsset" id="tex6"]
+name = "T6_MossyStone"
+id = 6
+albedo_texture = ExtResource("alb_mossy")
+normal_texture = ExtResource("nrm_mossy")
+uv_scale = 0.1
+detiling_rotation = 0.2
+detiling_shift = 0.15
+roughness = 1.0
+
+[sub_resource type="Terrain3DTextureAsset" id="tex7"]
+name = "T7_Snow"
+id = 7
+albedo_texture = ExtResource("alb_snow")
+normal_texture = ExtResource("nrm_snow")
+uv_scale = 0.1
+detiling_rotation = 0.2
+detiling_shift = 0.15
+roughness = 1.0
+
+[resource]
+texture_list = Array[Terrain3DTextureAsset]([SubResource("tex0"), SubResource("tex1"), SubResource("tex2"), SubResource("tex3"), SubResource("tex4"), SubResource("tex5"), SubResource("tex6"), SubResource("tex7")])

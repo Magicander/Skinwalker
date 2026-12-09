@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Ground037",
+    "label": "Pine-needle forest floor",
+    "category": "ForestFloor",
+    "tile_meters": 2.0,
+    "albedo_height": "Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground037_AlbedoHeight.png",
+    "normal_ao_rough": "Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground037_NormalAORoughness.png",
+    "maps": {
+      "albedo": true,
+      "height": true,
+      "normal_gl": true,
+      "roughness": true,
+      "ao": true
+    },
+    "generated_maps": [],
+    "source": "https://ambientcg.com/view?id=Ground037",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "Ground033",
+    "label": "Dark organic soil",
+    "category": "Ground",
+    "tile_meters": 2.0,
+    "albedo_height": "Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground033_AlbedoHeight.png",
+    "normal_ao_rough": "Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground033_NormalAORoughness.png",
+    "maps": {
+      "albedo": true,
+      "height": true,
+      "normal_gl": true,
+      "roughness": true,
+      "ao": true
+    },
+    "generated_maps": [],
+    "source": "https://ambientcg.com/view?id=Ground033",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "Ground048",
+    "label": "Damp packed earth / mud",
+    "category": "Mud",
+    "tile_meters": 2.0,
+    "albedo_height": "Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground048_AlbedoHeight.png",
+    "normal_ao_rough": "Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground048_NormalAORoughness.png",
+    "maps": {
+      "albedo": true,
+      "height": true,
+      "normal_gl": true,
+      "roughness": true,
+      "ao": true
+    },
+    "generated_maps": [],
+    "source": "https://ambientcg.com/view?id=Ground048",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "Moss001",
+    "label": "Feather moss ground",
+    "category": "Moss",
+    "tile_meters": 1.0,
+    "albedo_height": "Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Moss001_AlbedoHeight.png",
+    "normal_ao_rough": "Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Moss001_NormalAORoughness.png",
+    "maps": {
+      "albedo": true,
+      "height": true,
+      "normal_gl": true,
+      "roughness": true,
+      "ao": true
+    },
+    "generated_maps": [],
+    "source": "https://ambientcg.com/view?id=Moss001",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "Grass001",
+    "label": "Natural grass",
+    "category": "Grass",
+    "tile_meters": 2.0,
+    "albedo_height": "Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Grass001_AlbedoHeight.png",
+    "normal_ao_rough": "Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Grass001_NormalAORoughness.png",
+    "maps": {
+      "albedo": true,
+      "height": true,
+      "normal_gl": true,
+      "roughness": true,
+      "ao": true
+    },
+    "generated_maps": [],
+    "source": "https://ambientcg.com/view?id=Grass001",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "Rock023",
+    "label": "Wet granite / cliff rock",
+    "category": "Rocks",
+    "tile_meters": 4.0,
+    "albedo_height": "Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock023_AlbedoHeight.png",
+    "normal_ao_rough": "Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock023_NormalAORoughness.png",
+    "maps": {
+      "albedo": true,
+      "height": true,
+      "normal_gl": true,
+      "roughness": true,
+      "ao": true
+    },
+    "generated_maps": [],
+    "source": "https://ambientcg.com/view?id=Rock023",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "Rock030",
+    "label": "Mossy stone",
+    "category": "Rocks",
+    "tile_meters": 2.0,
+    "albedo_height": "Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock030_AlbedoHeight.png",
+    "normal_ao_rough": "Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock030_NormalAORoughness.png",
+    "maps": {
+      "albedo": true,
+      "height": true,
+      "normal_gl": true,
+      "roughness": true,
+      "ao": true
+    },
+    "generated_maps": [],
+    "source": "https://ambientcg.com/view?id=Rock030",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "Snow001",
+    "label": "Forest snow patch",
+    "category": "Snow",
+    "tile_meters": 2.0,
+    "albedo_height": "Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Snow001_AlbedoHeight.png",
+    "normal_ao_rough": "Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Snow001_NormalAORoughness.png",
+    "maps": {
+      "albedo": true,
+      "height": true,
+      "normal_gl": true,
+      "roughness": true,
+      "ao": false
+    },
+    "generated_maps": [],
+    "source": "https://ambientcg.com/view?id=Snow001",
+    "license": "CC0 1.0"
+  }
+]

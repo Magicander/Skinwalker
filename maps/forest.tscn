@@ -1,0 +1,242 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://maps/build_forest.gd" id="1_build"]
+[ext_resource type="PackedScene" path="res://Environment/ForestAssetLibrary/Terrain3D/InstancerMeshes/fern_02_a.tscn" id="2_4q7e7"]
+[ext_resource type="PackedScene" path="res://Environment/ForestAssetLibrary/Terrain3D/InstancerMeshes/shrub_03_a.tscn" id="3_x6yoa"]
+[ext_resource type="PackedScene" path="res://Environment/ForestAssetLibrary/Terrain3D/InstancerMeshes/shrub_02_a.tscn" id="4_dm4t5"]
+[ext_resource type="PackedScene" path="res://Environment/ForestAssetLibrary/Terrain3D/InstancerMeshes/moss_01_tall_a_LOD0.tscn" id="5_t35ux"]
+[ext_resource type="PackedScene" path="res://Environment/ForestAssetLibrary/Terrain3D/InstancerMeshes/rock_07.tscn" id="6_g3sal"]
+[ext_resource type="PackedScene" path="res://Environment/ForestAssetLibrary/Terrain3D/InstancerMeshes/tree_stump_01.tscn" id="7_ta0th"]
+[ext_resource type="PackedScene" path="res://Environment/ForestAssetLibrary/Terrain3D/InstancerMeshes/shrub_03_b.tscn" id="8_6h6cb"]
+[ext_resource type="PackedScene" path="res://Environment/ForestAssetLibrary/Terrain3D/InstancerMeshes/fern_02_c.tscn" id="9_8n5ys"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground037_AlbedoHeight.png" id="10_d33wl"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground037_NormalAORoughness.png" id="11_lafvq"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Moss001_AlbedoHeight.png" id="12_gjp7v"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Moss001_NormalAORoughness.png" id="13_pjtmn"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Grass001_AlbedoHeight.png" id="14_27lmm"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Grass001_NormalAORoughness.png" id="15_5nuwy"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground033_AlbedoHeight.png" id="16_umkx4"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground033_NormalAORoughness.png" id="17_88r2t"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground048_AlbedoHeight.png" id="18_mlpun"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground048_NormalAORoughness.png" id="19_bt42w"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock023_AlbedoHeight.png" id="20_o5ue6"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock023_NormalAORoughness.png" id="21_skbff"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock030_AlbedoHeight.png" id="22_7t4jw"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock030_NormalAORoughness.png" id="23_22rln"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Snow001_AlbedoHeight.png" id="24_p0rfp"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Snow001_NormalAORoughness.png" id="25_apt7r"]
+
+[sub_resource type="Terrain3DMaterial" id="Terrain3DMaterial_60ayo"]
+_shader_parameters = {
+&"bias_distance": null,
+&"blend_sharpness": null,
+&"depth_blur": null,
+&"distant_normal_scale": null,
+&"flat_terrain_normals": null,
+&"general_uniforms": null,
+&"ground_level": null,
+&"mipmap_bias": null,
+&"mipmaps": null,
+&"private": null,
+&"region_blend": null
+}
+world_background = 0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_s5d7m"]
+name = "Fern A"
+scene_file = ExtResource("2_4q7e7")
+density = 10.0
+cast_shadows = 0
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 45.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_7st8n"]
+name = "Shrub 3a"
+id = 1
+scene_file = ExtResource("3_x6yoa")
+density = 10.0
+cast_shadows = 0
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 55.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_drw24"]
+name = "Shrub 2a"
+id = 2
+scene_file = ExtResource("4_dm4t5")
+density = 2.9024892
+cast_shadows = 0
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 55.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_wtq2p"]
+name = "Moss tall"
+id = 3
+scene_file = ExtResource("5_t35ux")
+density = 10.0
+cast_shadows = 0
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 35.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_3orbs"]
+name = "Rock"
+id = 4
+scene_file = ExtResource("6_g3sal")
+density = 10.0
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 80.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_ck41n"]
+name = "Stump"
+id = 5
+scene_file = ExtResource("7_ta0th")
+density = 7.7025023
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 70.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_kdiar"]
+name = "Shrub 3b"
+id = 6
+scene_file = ExtResource("8_6h6cb")
+density = 10.0
+cast_shadows = 0
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 55.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_rtp2c"]
+name = "Fern C"
+id = 7
+scene_file = ExtResource("9_8n5ys")
+density = 10.0
+cast_shadows = 0
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 45.0
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_0rcse"]
+name = "T0_ForestFloor"
+albedo_texture = ExtResource("10_d33wl")
+normal_texture = ExtResource("11_lafvq")
+roughness = 1.0
+detiling_rotation = 0.25
+detiling_shift = 0.2
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_nwynl"]
+name = "T1_Moss"
+id = 1
+albedo_texture = ExtResource("12_gjp7v")
+normal_texture = ExtResource("13_pjtmn")
+roughness = 1.0
+detiling_rotation = 0.25
+detiling_shift = 0.2
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_na6q8"]
+name = "T2_Grass"
+id = 2
+albedo_texture = ExtResource("14_27lmm")
+normal_texture = ExtResource("15_5nuwy")
+roughness = 1.0
+detiling_rotation = 0.25
+detiling_shift = 0.2
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_r1txs"]
+name = "T3_DarkSoil"
+id = 3
+albedo_texture = ExtResource("16_umkx4")
+normal_texture = ExtResource("17_88r2t")
+roughness = 1.0
+detiling_rotation = 0.25
+detiling_shift = 0.2
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_ybcc4"]
+name = "T4_Mud"
+id = 4
+albedo_texture = ExtResource("18_mlpun")
+normal_texture = ExtResource("19_bt42w")
+roughness = 1.0
+detiling_rotation = 0.25
+detiling_shift = 0.2
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_ah8ex"]
+name = "T5_Granite"
+id = 5
+albedo_texture = ExtResource("20_o5ue6")
+normal_texture = ExtResource("21_skbff")
+roughness = 1.0
+detiling_rotation = 0.2
+detiling_shift = 0.15
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_b0suu"]
+name = "T6_MossyStone"
+id = 6
+albedo_texture = ExtResource("22_7t4jw")
+normal_texture = ExtResource("23_22rln")
+roughness = 1.0
+detiling_rotation = 0.2
+detiling_shift = 0.15
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_5xkrl"]
+name = "T7_Snow"
+id = 7
+albedo_texture = ExtResource("24_p0rfp")
+normal_texture = ExtResource("25_apt7r")
+roughness = 1.0
+detiling_rotation = 0.2
+detiling_shift = 0.15
+
+[sub_resource type="Terrain3DAssets" id="Terrain3DAssets_dbl8k"]
+mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_s5d7m"), SubResource("Terrain3DMeshAsset_7st8n"), SubResource("Terrain3DMeshAsset_drw24"), SubResource("Terrain3DMeshAsset_wtq2p"), SubResource("Terrain3DMeshAsset_3orbs"), SubResource("Terrain3DMeshAsset_ck41n"), SubResource("Terrain3DMeshAsset_kdiar"), SubResource("Terrain3DMeshAsset_rtp2c")])
+texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_0rcse"), SubResource("Terrain3DTextureAsset_nwynl"), SubResource("Terrain3DTextureAsset_na6q8"), SubResource("Terrain3DTextureAsset_r1txs"), SubResource("Terrain3DTextureAsset_ybcc4"), SubResource("Terrain3DTextureAsset_ah8ex"), SubResource("Terrain3DTextureAsset_b0suu"), SubResource("Terrain3DTextureAsset_5xkrl")])
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ecwg8"]
+sky_top_color = Color(0.28, 0.46, 0.72, 1)
+sky_horizon_color = Color(0.66, 0.74, 0.68, 1)
+ground_bottom_color = Color(0.1, 0.12, 0.08, 1)
+ground_horizon_color = Color(0.32, 0.36, 0.28, 1)
+
+[sub_resource type="Sky" id="Sky_ft6tc"]
+sky_material = SubResource("ProceduralSkyMaterial_ecwg8")
+
+[sub_resource type="Environment" id="Environment_wjg4v"]
+background_mode = 2
+sky = SubResource("Sky_ft6tc")
+ambient_light_source = 3
+ambient_light_energy = 1.05
+fog_enabled = true
+fog_light_color = Color(0.58, 0.66, 0.58, 1)
+fog_density = 0.012
+fog_aerial_perspective = 0.5
+
+[node name="Forest" type="Node3D" unique_id=547071118]
+script = ExtResource("1_build")
+built = true
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1914954134]
+transform = Transform3D(0.8, 0.033945546, 0.599039, 0, 0.9983983, -0.05657591, -0.6, 0.045260727, 0.79871863, 8, 2.8, 18)
+current = false
+far = 280.0
+
+[node name="Terrain3D" type="Terrain3D" parent="." unique_id=1344251924]
+data_directory = "res://maps/forest_data"
+material = SubResource("Terrain3DMaterial_60ayo")
+assets = SubResource("Terrain3DAssets_dbl8k")
+collision_mode = 3
+displacement_sharpness = 0.5
+top_level = true
+metadata/_edit_lock_ = true
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=815272878]
+transform = Transform3D(0.6156615, 0.41758206, -0.668271, 0, 0.8480481, 0.52991927, 0.7880107, -0.32625088, 0.5221106, 0, 0, 0)
+light_color = Color(1, 0.94, 0.82, 1)
+light_energy = 1.12
+shadow_enabled = true
+directional_shadow_max_distance = 140.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1364027902]
+environment = SubResource("Environment_wjg4v")

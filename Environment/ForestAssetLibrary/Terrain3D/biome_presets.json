@@ -1,0 +1,53 @@
+{
+  "notes": "Reusable Terrain3D painting recipes. Do not auto-cover an entire terrain. Paint by hand or call Terrain3DInstancer from your own tools.",
+  "version": "1.1.0",
+  "textures": {
+    "T0_ForestFloor": { "id": 0, "source": "Ground037", "uv_scale": 0.04, "use": "base Scandinavian forest floor" },
+    "T1_Moss": { "id": 1, "source": "Moss001", "uv_scale": 0.07, "use": "damp moss overlay in shade" },
+    "T2_Grass": { "id": 2, "source": "Grass001", "uv_scale": 0.05, "use": "clearings and forest edge" },
+    "T3_DarkSoil": { "id": 3, "source": "Ground033", "uv_scale": 0.045, "use": "bare organic soil" },
+    "T4_Mud": { "id": 4, "source": "Ground048", "uv_scale": 0.04, "use": "wet depressions and paths" },
+    "T5_Granite": { "id": 5, "source": "Rock023", "uv_scale": 0.03, "use": "bedrock and steep slopes" },
+    "T6_MossyStone": { "id": 6, "source": "Rock030", "uv_scale": 0.035, "use": "rocky ground" },
+    "T7_Snow": { "id": 7, "source": "Snow001", "uv_scale": 0.04, "use": "late-season patches" }
+  },
+  "presets": {
+    "dense_forest": {
+      "base_texture": "T0_ForestFloor",
+      "overlay_texture": "T1_Moss",
+      "meshes": ["NorwaySpruce (user-supplied)", "fern variants", "shrub_03", "moss patches"],
+      "density": "high trees, medium ferns, low shrubs",
+      "avoid": "do not paint wall-to-wall grass"
+    },
+    "forest_clearing": {
+      "base_texture": "T2_Grass",
+      "overlay_texture": "T0_ForestFloor",
+      "meshes": ["sparse spruce", "stumps", "dry branches"],
+      "density": "low"
+    },
+    "rocky_ground": {
+      "base_texture": "T6_MossyStone",
+      "overlay_texture": "T5_Granite",
+      "meshes": ["rock_07", "rock_09", "rock_moss_set pieces"],
+      "density": "medium rocks, almost no grass"
+    },
+    "wet_forest_floor": {
+      "base_texture": "T4_Mud",
+      "overlay_texture": "T1_Moss",
+      "meshes": ["fern", "moss_01 pieces"],
+      "density": "low trees, high moss"
+    },
+    "forest_edge": {
+      "base_texture": "T2_Grass",
+      "overlay_texture": "T3_DarkSoil",
+      "meshes": ["young spruce (user-supplied)", "shrub_02", "shrub_03"],
+      "density": "medium"
+    },
+    "sparse_vegetation": {
+      "base_texture": "T3_DarkSoil",
+      "overlay_texture": "T0_ForestFloor",
+      "meshes": ["dead_tree_trunk", "stumps", "dry branches"],
+      "density": "very low"
+    }
+  }
+}

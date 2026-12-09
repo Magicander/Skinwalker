@@ -1,0 +1,38 @@
+[gd_scene format=4]
+
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_diff_1k.jpg" id="1_6vspl"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_arm_1k.jpg" id="2_e47mf"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_nor_gl_1k.jpg" id="3_lh2gm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bh0c0"]
+resource_name = "moss_01"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_6vspl")
+metallic_texture = ExtResource("2_e47mf")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_e47mf")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 2.0
+normal_texture = ExtResource("3_lh2gm")
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_m5b2v"]
+_surfaces = [{
+"aabb": AABB(-0.0053387983, 0, -0.002874753, 0.010677597, 0.01758248, 0.005749506),
+"attribute_data": PackedByteArray("/Er8PsmASD+LkQo/tJ8zP5DlDz/LdUs/8/TyPr1SPT/99Pw+nOIbP5hUGD+tbC0/m0wbP7t2Oz8="),
+"format": 34359742487,
+"index_count": 18,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAwAEAAEAAQAEAAUAAgABAAUAAgAFAAYA"),
+"material": SubResource("StandardMaterial3D_bh0c0"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 7,
+"vertex_data": PackedByteArray("HeWTu8MFkTqwFDy5AMDPtY0S5ztcs8e6ABfcOQAAAABaZjw7FvGuu9Puqzu2JDS7YPHTuiIJkDyM9t26FvGuO74yCzxaZjy77BSrO5ZDgzuotqK5PmMYpDvMkrrIeReb7d/6tahxCao136y7w2SRmP/GCrSbgmKC1+EwsKKP7Zq97hmx/IjsrGvqQ7U=")
+}]
+
+[node name="moss_01_h_LOD0" type="Node3D" unique_id=26155441]
+
+[node name="moss_01_h_LOD0LOD0" type="MeshInstance3D" parent="." unique_id=524900089]
+mesh = SubResource("ArrayMesh_m5b2v")

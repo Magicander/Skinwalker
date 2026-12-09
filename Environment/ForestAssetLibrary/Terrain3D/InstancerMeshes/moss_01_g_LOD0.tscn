@@ -1,0 +1,38 @@
+[gd_scene format=4]
+
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_diff_1k.jpg" id="1_rvmtu"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_arm_1k.jpg" id="2_0fu3m"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_nor_gl_1k.jpg" id="3_hlrxm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bh0c0"]
+resource_name = "moss_01"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_rvmtu")
+metallic_texture = ExtResource("2_0fu3m")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_0fu3m")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 2.0
+normal_texture = ExtResource("3_hlrxm")
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_e4ikt"]
+_surfaces = [{
+"aabb": AABB(-0.0064440966, 0, -0.0047375616, 0.012888193, 0.02155184, 0.009475123),
+"attribute_data": PackedByteArray("jPCLPegoaD61QDU9tfQ0Pt743T2JeIk+tPAzPrW4ND7q+Ok9kwiTPaT4Iz73lHY+oiEiP7agtT6llCQ/8LhvPreuNj+YXBg+o3kjP/Sq8z6+xj0/xWLFPssLSz/x6HA+5LDjPbBUMD7bkNo96yxrPriRNz/26HU+sqcxP7YYtj4="),
+"format": 34359742487,
+"index_count": 48,
+"index_data": PackedByteArray("AAAMAA0AAAABAAwAAAANAAIAAQAEAAwAAgANAAUADAAEAAMADQADAAUADQAMAAMABgAOAA8ABgAHAA4ABgAPAAkABwAIAA4ACQAPAAoADgAIAAsADwALAAoADwAOAAsA"),
+"material": SubResource("StandardMaterial3D_bh0c0"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 16,
+"vertex_data": PackedByteArray("kV93uzKrhjtuZ7W6ACnTu+MZFDyAaeC5ACzGuAAAAABYo1e6ACnTO1EbHjziETy7QGZKudOdojywff+5tOGsOyY4OTuCEAm7pHiRuhH/8DumYic7FDPmup2nbzyMPZs71DeNunyNsDyc9ic7wJXGuAAAAACQ3Ve6QElNubTQBDyMPZu7cGftuWg3lTyMk4+7MI/yOXKfGzyqAra6ANzPNmKsfzvYckq6EO5IOmVxhTyAb3s5oH/6Oew/DjyQkZ66lH1xfcb738CMiWN6uf/fus2IQX5L/j3FhJmJgcD42c91k3F4R/sqzNSY24RY/pjNCtUceiHl/+9J0+l9heIT78fVdZTT3o/5DuuWeSjfcflw/SNosSFU+GbvOaGoHHL2vJKZfYD61MtPiuOA5/yexiznxYps3uH7ufEYe0bevPs=")
+}]
+
+[node name="moss_01_g_LOD0" type="Node3D" unique_id=1560429018]
+
+[node name="moss_01_g_LOD0LOD0" type="MeshInstance3D" parent="." unique_id=385695983]
+mesh = SubResource("ArrayMesh_e4ikt")

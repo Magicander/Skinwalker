@@ -1,0 +1,38 @@
+[gd_scene format=4]
+
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_diff_1k.jpg" id="1_wg0d6"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_arm_1k.jpg" id="2_72xxh"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_nor_gl_1k.jpg" id="3_qc52k"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bh0c0"]
+resource_name = "moss_01"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_wg0d6")
+metallic_texture = ExtResource("2_72xxh")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_72xxh")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 2.0
+normal_texture = ExtResource("3_qc52k")
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_qd0sv"]
+_surfaces = [{
+"aabb": AABB(-0.0107114315, 0, -0.0056549786, 0.021422863, 0.033593837, 0.011309957),
+"attribute_data": PackedByteArray("hl6GPrNsMz6Icog+lGiUPaJooj7nwGY9tAS0PrJwMj63LLc+kjiSPbG4sD6KWIo+jYqMPoy4iz6jGKM+t1C3PpnimD65wLg+rtytPrgMuD78FPw+raisPvOI8j6uxK0+5ITjPoGQgD6DbAM/rWatPoTEAz//DH8+2lTaPp50Hj6E/QM/nXgdPu6s7T7TIFM91YzUPoNAgz2CZAI/hGiEPZ3OnD6w+C8+n8SePoeQhj72kvU+93x3PvHG8D6bABs+"),
+"format": 34359742487,
+"index_count": 72,
+"index_data": PackedByteArray("FAABAAIAFAAAAAEAAwAUAAIAAwACAAQABQAUAAMAFQAAABQABQAVABQACQAVAAUAFQAGAAAACQAHABUABwAGABUABwAIAAYACgAMABYACgALAAwADQAKABYAFgAMAA8ADQAWAA4AFgAPABcADgAWABcAFwAPABIADgAXABAAFwASABEAEAAXABEAEAARABMA"),
+"material": SubResource("StandardMaterial3D_bh0c0"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("YAsluUybrjwWaqA78bgNPKO45zxmTbk7YpH4O7l1BT0InTY6uIFzu/vTsDxmTbm7DgSPO50XCT30u2i7aLUEvHt5Kjyoizy75XWyu3uANTw68bQ7RUHzuysM1Dn81vI6cMbbu9BNWzgo5Io71/8FvEfkajngpy26qBLzu3P6uTmAIu46/F2mu/ONeznYT+o61rAku2M7NzwAq5y51kMkvAAAAAAggPI6AH8vvGp3RzxYxDE7zIRDO/ZuoTyk6w67fcPQu8fmyjy0SpM6uvvlO/hbAT1kz4U6/34vPMdb2zzAzlC6OJ/gOrGZCT182yU7fBDjuqRDsjwApLW5k5Dau5Z8QTyQoZM69qPXu+dkUDz0xow65FDAuqt6uDy4wCK6RdbOOO4G/+ws0lswYhpx8uDVQDQVHcPz/tqTQPYG1++Z2Sg4USLd9cTqDFLkCaeO7OgrT6QHnI9y+ClcZQHojl34plwhALmOh/ihW/YCFI+rA30Y7RzDvVAIPBcZHZG9zAM4HEok2sSlAJvm6Bt+vssAy+LyJ8zGpg9z6644ZNFTDvLm+T2j0hYcBfPTQzzWyxv+9H5BBtZnHOfw/kbB1ubYjTwoB03uzeZRTp0IRY81AQ0eGSYmxXwPXOmJOwnS")
+}]
+
+[node name="moss_01_tall_a_LOD0" type="Node3D" unique_id=958548350]
+
+[node name="moss_01_tall_a_LOD0LOD0" type="MeshInstance3D" parent="." unique_id=1175260305]
+mesh = SubResource("ArrayMesh_qd0sv")
