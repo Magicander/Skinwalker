@@ -1,0 +1,19 @@
+[gd_resource type="Terrain3DMaterial" format=3]
+
+[resource]
+_shader_parameters = {
+&"ground_level": 18.0,
+&"region_blend": 0.75,
+&"blend_sharpness": 0.085,
+&"distant_normal_scale": 1.15,
+&"world_noise_scale": 17.0,
+&"world_noise_height": 8.0,
+&"world_noise_max_octaves": 4,
+&"world_noise_min_octaves": 2,
+&"world_noise_lod_distance": 1450.0
+}
+world_background = 2
+texture_filtering = 0
+auto_shader_enabled = false
+projection_enabled = true
+max_regions = 64

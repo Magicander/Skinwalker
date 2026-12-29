@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/krucze/etap31/wood/timber.gdshader" id="1_mbeig"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap31/wood/weathered_planks_normal.res" id="2_umkl3"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap31/wood/weathered_planks_albedo.res" id="3_4ithb"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap31/wood/moss_wood_normal.res" id="4_bt0j0"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap31/wood/moss_wood_albedo.res" id="5_c30b2"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_mbeig")
+shader_parameter/grain = ExtResource("3_4ithb")
+shader_parameter/fibres = ExtResource("2_umkl3")
+shader_parameter/lichen = ExtResource("5_c30b2")
+shader_parameter/growth = ExtResource("4_bt0j0")
+shader_parameter/boards = true

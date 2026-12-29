@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/krucze/etap31/leaves.gdshader" id="1_1w5sg"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap31/meshes/1f7899c613e2b578.res" id="2_dy5dt"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_1w5sg")
+shader_parameter/diffuse_map = ExtResource("2_dy5dt")
+shader_parameter/tint = Vector3(0.58, 0.65, 0.53)
+shader_parameter/cutoff = 0.32
+shader_parameter/wind = 0.041
+shader_parameter/root_length = 3.4

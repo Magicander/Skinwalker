@@ -1,0 +1,36 @@
+[gd_resource type="Terrain3DMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/krucze/etap37/terrain.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://maps/krucze/roads/index.res" id="2"]
+[ext_resource type="Texture2D" path="res://maps/krucze/roads/corridors.res" id="3"]
+[ext_resource type="Texture2D" path="res://maps/krucze/roads/grain.res" id="4"]
+
+[ext_resource type="Texture2D" path="res://maps/krucze/etap37/meshes/patch.res" id="patch"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap37/meshes/soil.res" id="soil"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap37/meshes/relief.res" id="relief"]
+
+[resource]
+_shader_parameters = {
+&"root_patch": ExtResource("patch"),
+&"root_soil": ExtResource("soil"),
+&"root_relief": ExtResource("relief"),
+&"road_index": ExtResource("2"),
+&"road_atlas": ExtResource("3"),
+&"road_noise": ExtResource("4"),
+&"ground_level": 18.0,
+&"region_blend": 0.75,
+&"blend_sharpness": 0.085,
+&"distant_normal_scale": 1.15,
+&"world_noise_scale": 17.0,
+&"world_noise_height": 8.0,
+&"world_noise_max_octaves": 4,
+&"world_noise_min_octaves": 2,
+&"world_noise_lod_distance": 1450.0
+}
+world_background = 2
+texture_filtering = 0
+auto_shader_enabled = false
+projection_enabled = true
+max_regions = 64
+shader_override = ExtResource("1")
+shader_override_enabled = true

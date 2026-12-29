@@ -1,0 +1,86 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/Head_00.res" id="1_rxj28"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/Head_00_Iron.res" id="2_72pab"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_00.res" id="3_lutwm"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_00_Iron.res" id="4_kyu4k"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_01.res" id="5_mijsr"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_01_Iron.res" id="6_v3miv"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_02.res" id="7_ww6j2"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_02_Iron.res" id="8_i2lul"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_03.res" id="9_ajarm"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_03_Iron.res" id="10_rdfq1"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_04.res" id="11_8x41e"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/P2_04_Iron.res" id="12_omsx4"]
+[ext_resource type="Shape3D" path="res://maps/krucze/etap31/wood/P2_walk.res" id="13_wig7w"]
+[ext_resource type="Shape3D" path="res://maps/krucze/etap31/wood/P2_barrier.res" id="14_tjox6"]
+
+[node name="P2" type="Node3D" unique_id=1608976378]
+
+[node name="Head_00" type="MeshInstance3D" parent="." unique_id=63623174]
+mesh = ExtResource("1_rxj28")
+
+[node name="Head_00_Iron" type="MeshInstance3D" parent="." unique_id=1569110207]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("2_72pab")
+
+[node name="P2_00" type="MeshInstance3D" parent="." unique_id=1095571582]
+mesh = ExtResource("3_lutwm")
+
+[node name="P2_00_Iron" type="MeshInstance3D" parent="." unique_id=1627773611]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("4_kyu4k")
+
+[node name="P2_01" type="MeshInstance3D" parent="." unique_id=167312825]
+mesh = ExtResource("5_mijsr")
+
+[node name="P2_01_Iron" type="MeshInstance3D" parent="." unique_id=691560835]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("6_v3miv")
+
+[node name="P2_02" type="MeshInstance3D" parent="." unique_id=1499562474]
+mesh = ExtResource("7_ww6j2")
+
+[node name="P2_02_Iron" type="MeshInstance3D" parent="." unique_id=601453265]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("8_i2lul")
+
+[node name="P2_03" type="MeshInstance3D" parent="." unique_id=1235400449]
+mesh = ExtResource("9_ajarm")
+
+[node name="P2_03_Iron" type="MeshInstance3D" parent="." unique_id=1147768581]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("10_rdfq1")
+
+[node name="P2_04" type="MeshInstance3D" parent="." unique_id=1000748903]
+mesh = ExtResource("11_8x41e")
+
+[node name="P2_04_Iron" type="MeshInstance3D" parent="." unique_id=306217943]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("12_omsx4")
+
+[node name="walk" type="StaticBody3D" parent="." unique_id=1541131854 groups=["walkable_deck"]]
+collision_layer = 8
+collision_mask = 4
+
+[node name="@CollisionShape3D@2" type="CollisionShape3D" parent="walk" unique_id=1697299589]
+shape = ExtResource("13_wig7w")
+
+[node name="barrier" type="StaticBody3D" parent="." unique_id=1575922346]
+collision_layer = 16
+collision_mask = 4
+
+[node name="@CollisionShape3D@3" type="CollisionShape3D" parent="barrier" unique_id=469710558]
+shape = ExtResource("14_tjox6")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c6wpuy44a45sx"
+
+[deps]
+
+files=["res://Krucze_Etap36/Krucze_Etap36/katalog.variant.translation", "res://Krucze_Etap36/Krucze_Etap36/katalog.family.translation"]
+
+source_file="res://Krucze_Etap36/Krucze_Etap36/katalog.csv"
+dest_files=["res://Krucze_Etap36/Krucze_Etap36/katalog.variant.translation", "res://Krucze_Etap36/Krucze_Etap36/katalog.family.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

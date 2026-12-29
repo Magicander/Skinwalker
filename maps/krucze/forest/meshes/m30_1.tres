@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/krucze/forest/wood.gdshader" id="1_e5soo"]
+[ext_resource type="Texture2D" path="res://maps/krucze/forest/meshes/aa093b437c25c13a.res" id="2_fe6hj"]
+[ext_resource type="Texture2D" path="res://maps/krucze/forest/meshes/749e01ba1b1d248d.res" id="3_a8vfh"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_e5soo")
+shader_parameter/diffuse_map = ExtResource("3_a8vfh")
+shader_parameter/bump = ExtResource("2_fe6hj")
+shader_parameter/tint = Vector3(0.82, 0.82, 0.78)
+shader_parameter/root_length = 0.55

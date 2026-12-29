@@ -1,0 +1,130 @@
+[gd_resource type="Terrain3DAssets" format=3]
+
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground037_AlbedoHeight.png" id="1_6xmh4"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground037_NormalAORoughness.png" id="2_am3qm"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Moss001_AlbedoHeight.png" id="3_2s2fg"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Moss001_NormalAORoughness.png" id="4_cf2b3"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Grass001_AlbedoHeight.png" id="5_m1f0j"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Grass001_NormalAORoughness.png" id="6_k85np"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground033_AlbedoHeight.png" id="7_7l8u8"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground033_NormalAORoughness.png" id="8_rvu03"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground048_AlbedoHeight.png" id="9_3snrh"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground048_NormalAORoughness.png" id="10_koj4o"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock023_AlbedoHeight.png" id="11_fffob"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock023_NormalAORoughness.png" id="12_nwbmf"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock030_AlbedoHeight.png" id="13_bmn1b"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock030_NormalAORoughness.png" id="14_w1rvq"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Snow001_AlbedoHeight.png" id="15_n4fth"]
+[ext_resource type="Texture2D" path="res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Snow001_NormalAORoughness.png" id="16_lx20r"]
+[ext_resource type="Texture2D" path="res://maps/krucze/roads/T8_Gravel033_albedo.res" id="17_xvnjy"]
+[ext_resource type="Texture2D" path="res://maps/krucze/roads/T8_Gravel033_normal.res" id="18_rr103"]
+[ext_resource type="Texture2D" path="res://maps/krucze/roads/T9_AerialMud1_albedo.res" id="19_3ik05"]
+[ext_resource type="Texture2D" path="res://maps/krucze/roads/T9_AerialMud1_normal.res" id="20_ihdgb"]
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_aeayh"]
+name = "T0_ForestFloor"
+albedo_color = Color(0.44705883, 0.47058824, 0.4509804, 1)
+albedo_texture = ExtResource("1_6xmh4")
+normal_texture = ExtResource("2_am3qm")
+roughness = 0.55
+uv_scale = 0.2
+detiling_rotation = 0.44
+detiling_shift = 0.38
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_wlgs6"]
+name = "T1_Moss"
+id = 1
+albedo_color = Color(0.58431375, 0.5764706, 0.44705883, 1)
+albedo_texture = ExtResource("3_2s2fg")
+normal_texture = ExtResource("4_cf2b3")
+roughness = 0.55
+uv_scale = 0.3
+detiling_rotation = 0.44
+detiling_shift = 0.38
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_17dp0"]
+name = "T2_Grass"
+id = 2
+albedo_color = Color(0.92941177, 0.89411765, 0.9647059, 1)
+albedo_texture = ExtResource("5_m1f0j")
+normal_texture = ExtResource("6_k85np")
+roughness = 0.55
+uv_scale = 0.23
+detiling_rotation = 0.44
+detiling_shift = 0.38
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_icds3"]
+name = "T3_DarkSoil"
+id = 3
+albedo_color = Color(0.44313726, 0.3882353, 0.34509805, 1)
+albedo_texture = ExtResource("7_7l8u8")
+normal_texture = ExtResource("8_rvu03")
+roughness = 0.55
+uv_scale = 0.16
+detiling_rotation = 0.44
+detiling_shift = 0.38
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_qlir8"]
+name = "T4_Mud"
+id = 4
+albedo_color = Color(0.7764706, 0.75686276, 0.68235296, 1)
+albedo_texture = ExtResource("9_3snrh")
+normal_texture = ExtResource("10_koj4o")
+roughness = 0.32
+uv_scale = 0.24
+detiling_rotation = 0.44
+detiling_shift = 0.38
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_ry0ko"]
+name = "T5_Granite"
+id = 5
+albedo_color = Color(0.5764706, 0.5803922, 0.54509807, 1)
+albedo_texture = ExtResource("11_fffob")
+normal_texture = ExtResource("12_nwbmf")
+roughness = 0.55
+uv_scale = 0.12
+detiling_rotation = 0.23
+detiling_shift = 0.38
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_sa6xw"]
+name = "T6_MossyStone"
+id = 6
+albedo_color = Color(0.9372549, 0.9137255, 0.83137256, 1)
+albedo_texture = ExtResource("13_bmn1b")
+normal_texture = ExtResource("14_w1rvq")
+roughness = 0.55
+uv_scale = 0.16
+detiling_rotation = 0.44
+detiling_shift = 0.38
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_ija6l"]
+name = "T7_Snow"
+id = 7
+albedo_texture = ExtResource("15_n4fth")
+normal_texture = ExtResource("16_lx20r")
+roughness = 0.55
+uv_scale = 0.13
+detiling_rotation = 0.44
+detiling_shift = 0.38
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_m1qmw"]
+name = "T8_Gravel033"
+id = 8
+albedo_color = Color(0.69, 0.61, 0.51, 1)
+albedo_texture = ExtResource("17_xvnjy")
+normal_texture = ExtResource("18_rr103")
+roughness = 0.04
+uv_scale = 0.37037036
+detiling_rotation = 0.31
+detiling_shift = 0.28
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_71o7h"]
+name = "T9_AerialMud1"
+id = 9
+albedo_texture = ExtResource("19_3ik05")
+normal_texture = ExtResource("20_ihdgb")
+roughness = 0.04
+uv_scale = 0.17857143
+
+[resource]
+texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_aeayh"), SubResource("Terrain3DTextureAsset_wlgs6"), SubResource("Terrain3DTextureAsset_17dp0"), SubResource("Terrain3DTextureAsset_icds3"), SubResource("Terrain3DTextureAsset_qlir8"), SubResource("Terrain3DTextureAsset_ry0ko"), SubResource("Terrain3DTextureAsset_sa6xw"), SubResource("Terrain3DTextureAsset_ija6l"), SubResource("Terrain3DTextureAsset_m1qmw"), SubResource("Terrain3DTextureAsset_71o7h")])

@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://maps/krucze/player.gd" id="1"]
+
+[sub_resource type="CapsuleShape3D" id="Body"]
+radius = 0.38
+height = 1.72
+
+[sub_resource type="StyleBoxFlat" id="Panel"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 11.0
+bg_color = Color(0.025, 0.052, 0.06, 0.83)
+border_width_left = 3
+border_color = Color(0.62, 0.89, 0.78, 1)
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 4
+collision_mask = 3
+floor_snap_length = 0.35
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.86, 0)
+shape = SubResource("Body")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 1.58, 0)
+current = true
+fov = 75.0
+near = 0.06
+far = 2250.0
+
+[node name="LandingFocus" type="Marker3D" parent="."]
+top_level = true
+
+[node name="HUD" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="Panel" type="PanelContainer" parent="HUD"]
+offset_left = 18.0
+offset_top = 18.0
+theme_override_styles/panel = SubResource("Panel")
+mouse_filter = 2
+
+[node name="Column" type="VBoxContainer" parent="HUD/Panel"]
+theme_override_constants/separation = 3
+
+[node name="Mode" type="Label" parent="HUD/Panel/Column"]
+theme_override_colors/font_color = Color(0.7, 0.96, 0.83, 1)
+theme_override_font_sizes/font_size = 14
+text = "LOT"
+
+[node name="Readings" type="Label" parent="HUD/Panel/Column"]
+theme_override_font_sizes/font_size = 15
+
+[node name="Keys" type="Label" parent="HUD/Panel/Column"]
+theme_override_colors/font_color = Color(0.78, 0.83, 0.85, 1)
+theme_override_font_sizes/font_size = 13
+text = "WASD  ruch    Spacja / Ctrl  góra / dół    Shift  szybciej    L  lądowanie"

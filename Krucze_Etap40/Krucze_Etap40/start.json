@@ -1,0 +1,19 @@
+{
+  "tracks": [
+    "res://audio/back_drop-dark-ambient-background-music-shadows-of-the-silent-forest-244008.mp3",
+    "res://audio/samuelfjohanns-darker-ambient-in-scandinavian-forest-190400.mp3",
+    "res://audio/tim_kulig_free_music-forest-ambience-152005.mp3"
+  ],
+  "master": 100,
+  "music": 15,
+  "sfx": 100,
+  "sensitivity": 1.0,
+  "period": "current",
+  "crossfade_seconds": 9,
+  "periods": [
+    "current",
+    "evening",
+    "night",
+    "morning"
+  ]
+}

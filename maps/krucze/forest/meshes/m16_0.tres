@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/krucze/forest/foliage.gdshader" id="1_uuujx"]
+[ext_resource type="Texture2D" path="res://maps/krucze/forest/meshes/4a91f0da5c1dd444.res" id="2_y6njd"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_uuujx")
+shader_parameter/diffuse_map = ExtResource("2_y6njd")
+shader_parameter/tint = Vector3(0.76, 0.67, 0.51)
+shader_parameter/cutoff = 0.4
+shader_parameter/wind = 0.021
+shader_parameter/root_length = 0.18

@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[node name="Rezerwy" type="Node3D" unique_id=2063151039]
+
+[node name="P0_Kamper" type="Marker3D" parent="." unique_id=854843073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -135, 22.24633, 134)
+metadata/radii_m = Vector2(22, 18)
+
+[node name="P1_Wieża" type="Marker3D" parent="." unique_id=1055785861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -290, 138.0866, -286)
+metadata/radii_m = Vector2(15, 13)
+
+[node name="Fundament" type="Marker3D" parent="P1_Wieża" unique_id=1664215103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, -0.274292, 0)
+metadata/size_m = Vector2(7, 7)
+
+[node name="P2_Pomost" type="Marker3D" parent="." unique_id=1142547771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 7.4653583, 10)
+metadata/radii_m = Vector2(8, 7)
+
+[node name="P3_Tartak" type="Marker3D" parent="." unique_id=1065628413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 397, 14.067374, -96)
+metadata/radii_m = Vector2(44, 31)
+
+[node name="Fundament" type="Marker3D" parent="P3_Tartak" unique_id=1931622235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, -3.3686914, -11)
+metadata/size_m = Vector2(26, 14)
+
+[node name="P4_Leśniczówka" type="Marker3D" parent="." unique_id=1043045133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -232, 52.570232, -73)
+metadata/radii_m = Vector2(27, 23)
+
+[node name="Fundament" type="Marker3D" parent="P4_Leśniczówka" unique_id=1261768480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -3.7243958, 6)
+metadata/size_m = Vector2(12, 8)
+
+[node name="P5_Kładki" type="Marker3D" parent="." unique_id=1406518817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -250, 9.049938, 320)
+metadata/radii_m = Vector2(7, 6)
+
+[node name="P6_Obozowisko" type="Marker3D" parent="." unique_id=7001672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 71, 13.786908, -354)
+metadata/radii_m = Vector2(17, 15)
+
+[node name="Fundament" type="Marker3D" parent="P6_Obozowisko" unique_id=1893424753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0.084023476, -3)
+metadata/size_m = Vector2(8, 6)
+
+[node name="P7_Rozdzielnia" type="Marker3D" parent="." unique_id=942962487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 223, 20.151093, 225)
+metadata/radii_m = Vector2(15, 13)
+
+[node name="Fundament" type="Marker3D" parent="P7_Rozdzielnia" unique_id=404162096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.4639225, 9)
+metadata/size_m = Vector2(8, 6)

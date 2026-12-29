@@ -1,0 +1,358 @@
+{
+  "models": [
+    {
+      "path": "res://assets/krucze/forest/models/five_birch_trees_pack_lowpoly_lods.glb",
+      "meshes": 30,
+      "triangles_unique_meshes": 136008,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/forest_floor_2k/forest_floor_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 107390,
+      "missing": [
+        "textures/forest_floor_nor_gl_2k.jpg",
+        "textures/forest_floor_arm_2k.jpg"
+      ],
+      "material_preview": true
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/forest_ground_04_2k/forest_ground_04_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 107390,
+      "missing": [
+        "textures/forest_ground_04_nor_gl_2k.jpg"
+      ],
+      "material_preview": true
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/forest_ground_06_2k/forest_ground_06_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 107390,
+      "missing": [
+        "textures/forest_ground_06_nor_gl_2k.jpg",
+        "textures/forest_ground_06_arm_2k.jpg"
+      ],
+      "material_preview": true
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/forrest_ground_03_2k/forrest_ground_03_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 107390,
+      "missing": [
+        "textures/forrest_ground_03_nor_gl_2k.jpg"
+      ],
+      "material_preview": true
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/river_small_rocks_2k/river_small_rocks_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 107390,
+      "missing": [
+        "textures/river_small_rocks_nor_gl_2k.jpg"
+      ],
+      "material_preview": true
+    },
+    {
+      "path": "res://assets/krucze/forest/models/grass_medium_01_2k.gltf/grass_medium_01_2k.gltf",
+      "meshes": 17,
+      "triangles_unique_meshes": 24730,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://assets/krucze/forest/models/root_cluster_01_2k.gltf/root_cluster_01_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 225261,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://assets/krucze/forest/models/shrub_04_2k.gltf/shrub_04_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 27327,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://assets/krucze/forest/models/tree_small_02_2k.gltf/tree_small_02_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 2062487,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/mountain_rock_01.glb",
+      "meshes": 1,
+      "triangles_unique_meshes": 47250,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods.glb",
+      "meshes": 107,
+      "triangles_unique_meshes": 127813,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/3_pine_bushes.glb",
+      "meshes": 3,
+      "triangles_unique_meshes": 1052,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush.glb",
+      "meshes": 7,
+      "triangles_unique_meshes": 135433,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite.glb",
+      "meshes": 7,
+      "triangles_unique_meshes": 114598,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps.glb",
+      "meshes": 9,
+      "triangles_unique_meshes": 81242,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite.glb",
+      "meshes": 9,
+      "triangles_unique_meshes": 4868,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_reeds.glb",
+      "meshes": 2,
+      "triangles_unique_meshes": 1303,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/moss_01_1k.gltf",
+      "meshes": 12,
+      "triangles_unique_meshes": 204,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Ferns/fern_02/fern_02_1k.gltf",
+      "meshes": 4,
+      "triangles_unique_meshes": 6232,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_02/shrub_02_1k.gltf",
+      "meshes": 4,
+      "triangles_unique_meshes": 27254,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_03/shrub_03_1k.gltf",
+      "meshes": 4,
+      "triangles_unique_meshes": 8287,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/pine_tree_01_2k.gltf",
+      "meshes": 3,
+      "triangles_unique_meshes": 17182252,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged.glb",
+      "meshes": 12,
+      "triangles_unique_meshes": 146274,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite.glb",
+      "meshes": 12,
+      "triangles_unique_meshes": 107579,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old.glb",
+      "meshes": 16,
+      "triangles_unique_meshes": 185268,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite.glb",
+      "meshes": 16,
+      "triangles_unique_meshes": 142087,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile.glb",
+      "meshes": 11,
+      "triangles_unique_meshes": 76941,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite.glb",
+      "meshes": 11,
+      "triangles_unique_meshes": 54542,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest.glb",
+      "meshes": 13,
+      "triangles_unique_meshes": 67069,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite.glb",
+      "meshes": 13,
+      "triangles_unique_meshes": 29401,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling.glb",
+      "meshes": 3,
+      "triangles_unique_meshes": 12249,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_lite.glb",
+      "meshes": 3,
+      "triangles_unique_meshes": 6756,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/FallenTrees/dead_tree_trunk/dead_tree_trunk_1k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 101802,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/rock_face_01_2k.gltf/rock_face_01_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 20174,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/rock_face_02_2k.gltf/rock_face_02_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 29566,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/Small/rock_07/rock_07_1k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 14844,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/Small/rock_09/rock_09_1k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 12416,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/Medium/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+      "meshes": 6,
+      "triangles_unique_meshes": 63127,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/Large/rock_moss_set_02/rock_moss_set_02_1k.gltf",
+      "meshes": 7,
+      "triangles_unique_meshes": 57647,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Logs/dead_tree_trunk_02_2k.gltf/dead_tree_trunk_02_2k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 83128,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Logs/pine_roots_2k.gltf/pine_roots_2k.gltf",
+      "meshes": 2,
+      "triangles_unique_meshes": 162693,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_01/tree_stump_01_1k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 41046,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_02/tree_stump_02_1k.gltf",
+      "meshes": 1,
+      "triangles_unique_meshes": 62345,
+      "missing": [],
+      "material_preview": false
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Branches/dry_branches_medium_01/dry_branches_medium_01_1k.gltf",
+      "meshes": 3,
+      "triangles_unique_meshes": 16803,
+      "missing": [],
+      "material_preview": false
+    }
+  ],
+  "ground_images": [
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_disp_2k.png",
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_rough_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_disp_2k.png",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_rough_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_disp_2k.png",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_rough_2k.jpg",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_disp_2k.png",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_rough_2k.jpg",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_disp_2k.png",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_rough_2k.jpg"
+  ]
+}

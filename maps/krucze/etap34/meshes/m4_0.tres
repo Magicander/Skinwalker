@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/krucze/etap34/needles.gdshader" id="1_likjl"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap34/meshes/4a91f0da5c1dd444.res" id="2_1epya"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_likjl")
+shader_parameter/diffuse_map = ExtResource("2_1epya")
+shader_parameter/tint = Vector3(0.72, 0.74, 0.57)
+shader_parameter/cutoff = 0.37
+shader_parameter/grass = true

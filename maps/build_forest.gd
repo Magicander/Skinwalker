@@ -10,7 +10,10 @@ const GRASS_REEDS := "res://Environment/ForestAssetLibrary/Vegetation/Grass/gras
 const GRASS_CLUMPS := "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps.glb"
 const BUSH_GLB := "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush.glb"
 const PINE_BUSH := "res://Environment/ForestAssetLibrary/Vegetation/Bushes/3_pine_bushes.glb"
-const CAMPER := "res://props/camper.glb"
+const CAMPER := "res://props/camper/camper.tscn"
+const CamperModel := preload("res://props/camper/camper.gd")
+const CAMPER_YAW := 0.7
+const CAMPER_AXES := Basis(Vector3.UP, CAMPER_YAW)
 const INST := "res://Environment/ForestAssetLibrary/Terrain3D/InstancerMeshes/"
 const CLEARING := Vector2(72.0, 82.0)
 const CLEARING_R := 12.0
@@ -32,6 +35,7 @@ func _ready() -> void:
 		_save()
 	var terrain := get_node_or_null("Terrain3D") as Terrain3D
 	if terrain:
+		_prepare_campsite(terrain)
 		_dress_ground(terrain)
 		_scatter_trees(terrain)
 		_scatter_grass(terrain)
@@ -616,12 +620,31 @@ func _scatter_clearing(terrain: Terrain3D) -> void:
 	print("[forest] clearing grass=%d bushes=%d" % [reeds.size(), photo.size() + pines.size()])
 
 
+func _site_distance(x: float, z: float) -> float:
+	var local := (Vector2(x, z) - CLEARING).rotated(CAMPER_YAW)
+	var trailer := (local - Vector2(-0.2, -0.3)).abs() - Vector2(1.7, 3.2)
+	var car_center := Vector2(CamperModel.CAR.x, CamperModel.CAR.z) * CamperModel.UNIT
+	var car := (local - car_center).rotated(CamperModel.CAR_YAW).abs() - Vector2(1.1, 2.77)
+	var steps := (local - Vector2(-1.95, 1.44)).abs() - Vector2(0.55, 0.5)
+	return minf(minf(maxf(trailer.x, trailer.y), maxf(car.x, car.y)), maxf(steps.x, steps.y))
+
+
 func _under_camper(x: float, z: float) -> bool:
-	var delta := Vector2(x, z) - CLEARING
-	var yaw := -0.7
-	var lx := delta.x * cos(yaw) - delta.y * sin(yaw)
-	var lz := delta.x * sin(yaw) + delta.y * cos(yaw)
-	return absf(lx) < 1.7 and absf(lz) < 3.5
+	return _site_distance(x, z) < 0.85
+
+
+func _prepare_campsite(terrain: Terrain3D) -> void:
+	# Level the parking area in memory only, blending into the original heightmap.
+	var level := _ground(terrain, CLEARING.x, CLEARING.y).y
+	for z in range(int(CLEARING.y) - 12, int(CLEARING.y) + 13):
+		for x in range(int(CLEARING.x) - 12, int(CLEARING.x) + 13):
+			var distance := _site_distance(x, z)
+			if distance >= 2.7:
+				continue
+			var pos := _ground(terrain, x, z)
+			terrain.data.set_height(pos, lerpf(level, pos.y, smoothstep(1.15, 2.7, distance)))
+	terrain.data.update_maps()
+	terrain.collision.update(Vector2i.MAX, true)
 
 
 func _spawn_camper(terrain: Terrain3D) -> void:
@@ -633,12 +656,8 @@ func _spawn_camper(terrain: Terrain3D) -> void:
 	var pos := _ground(terrain, CLEARING.x, CLEARING.y)
 	if pos == Vector3.INF:
 		pos = ORIGIN + Vector3(CLEARING.x, 0.0, CLEARING.y)
-	camper.scale = Vector3.ONE * (2.65 / 0.45)
-	camper.rotation.y = 0.7
+	camper.rotation.y = CAMPER_YAW
 	camper.global_position = pos
-	for mi in camper.find_children("*", "MeshInstance3D", true, false):
-		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON
-		mi.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
 
 
 func _spawn_walker(terrain: Terrain3D) -> void:
@@ -648,16 +667,24 @@ func _spawn_walker(terrain: Terrain3D) -> void:
 	if old_cam:
 		old_cam.current = false
 	var walker: CharacterBody3D = load("res://player/forest_walker.tscn").instantiate()
+	# The measured doorway is 0.76 m wide. Keep height and eye level unchanged.
+	var body: CollisionShape3D = walker.get_node("CollisionShape3D")
+	body.shape = body.shape.duplicate()
+	body.shape.radius = 0.29
+	var center := ORIGIN + Vector3(CLEARING.x, 0, CLEARING.y)
+	var stand := center + CAMPER_AXES * Vector3(-7.2, 0, 1.44)
+	walker.position = stand
 	add_child(walker)
-	var stand := ORIGIN + Vector3(CLEARING.x, 0.0, CLEARING.y + 7.2)
 	var h := terrain.data.get_height(stand)
 	if is_nan(h):
 		stand.y = 1.05
 	else:
-		stand.y = h + 1.05
+		stand.y = h + 0.05
 	walker.global_position = stand
-	var look := ORIGIN + Vector3(CLEARING.x, stand.y, CLEARING.y)
+	var look := center + CAMPER_AXES * Vector3(0, stand.y, 1.44)
 	walker.look_at(look, Vector3.UP)
+	if has_node("Camper/Door"):
+		$Camper/Door.bind_player(walker)
 
 
 func _tune_perf() -> void:

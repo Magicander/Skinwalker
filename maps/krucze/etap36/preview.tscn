@@ -1,0 +1,145 @@
+[gd_scene format=3]
+
+[ext_resource type="Terrain3DAssets" path="res://maps/krucze/etap31/ground/assets.tres" id="1_surfaces"]
+[ext_resource type="Terrain3DMaterial" path="res://maps/krucze/roads/ground_material.tres" id="2_ground"]
+[ext_resource type="Shader" path="res://maps/krucze/lake.gdshader" id="3_water"]
+[ext_resource type="Texture2D" path="res://maps/krucze/shore.res" id="4_shore"]
+[ext_resource type="Texture2D" path="res://maps/krucze/ripples.res" id="5_waves"]
+[ext_resource type="PackedScene" path="res://props/camper.glb" id="6_trailer"]
+[ext_resource type="PackedScene" path="res://maps/krucze/player.tscn" id="7_player"]
+
+[ext_resource type="Script" path="res://maps/krucze/etap34/weather.gd" id="8"]
+[ext_resource type="PackedScene" path="res://maps/krucze/roads/reservations.tscn" id="9"]
+
+[ext_resource type="PackedScene" path="res://maps/krucze/etap36/forest.tscn" id="10"]
+
+[ext_resource type="Script" path="res://maps/krucze/etap31/deck_player.gd" id="11"]
+[ext_resource type="PackedScene" path="res://maps/krucze/etap31/P2.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://maps/krucze/etap31/P5.tscn" id="13"]
+
+[ext_resource type="Script" path="res://maps/krucze/etap35/camp.gd" id="14"]
+
+[sub_resource type="ShaderMaterial" id="LakeMaterial"]
+shader = ExtResource("3_water")
+shader_parameter/shore = ExtResource("4_shore")
+shader_parameter/ripples = ExtResource("5_waves")
+
+[sub_resource type="PlaneMesh" id="Lake"]
+material = SubResource("LakeMaterial")
+size = Vector2(410, 451)
+
+[sub_resource type="ProceduralSkyMaterial" id="Daylight"]
+sky_top_color = Color(0.215, 0.38, 0.59, 1)
+sky_horizon_color = Color(0.74, 0.802, 0.85, 1)
+sky_curve = 0.16
+ground_bottom_color = Color(0.684, 0.746, 0.792, 1)
+ground_horizon_color = Color(0.74, 0.802, 0.85, 1)
+sun_angle_max = 8.0
+sun_curve = 0.12
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("Daylight")
+
+[sub_resource type="Environment" id="Valley"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 3
+ambient_light_energy = 0.69
+tonemap_mode = 2
+tonemap_white = 4.0
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.74, 0.802, 0.85, 1)
+fog_light_energy = 1.0
+fog_sun_scatter = 0.09
+fog_density = 1.0
+fog_aerial_perspective = 0.78
+fog_sky_affect = 0.12
+fog_depth_begin = 64.0
+fog_depth_end = 1980.0
+fog_depth_curve = 1.67
+
+[sub_resource type="BoxShape3D" id="CaravanBody"]
+size = Vector3(2.6208, 2.3856, 5.4544)
+
+[sub_resource type="BoxShape3D" id="Axle"]
+size = Vector3(2.2848, 0.8288, 0.8512)
+
+[sub_resource type="BoxShape3D" id="Drawbar"]
+size = Vector3(0.4032, 0.616, 0.9632)
+
+[node name="JezioroKrucze" type="Node3D"]
+script = ExtResource("8")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Valley")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.60, -0.65, 0)
+light_color = Color(1, 0.967, 0.909, 1)
+light_energy = 1.58
+shadow_enabled = true
+shadow_opacity = 0.82
+shadow_bias = 0.043
+directional_shadow_max_distance = 74.0
+directional_shadow_mode = 1
+
+[node name="Terrain3D" type="Terrain3D" parent="." node_paths=PackedStringArray("light_target")]
+data_directory = "res://maps/krucze/etap31/terrain"
+material = ExtResource("2_ground")
+assets = ExtResource("1_surfaces")
+light_target = NodePath("../Sun")
+collision_mode = 1
+collision_shape_size = 16
+collision_radius = 48
+collision_layer = 1
+collision_mask = 4
+mesh_lods = 6
+mesh_size = 48
+top_level = true
+metadata/_edit_lock_ = true
+
+[node name="Lake" type="MeshInstance3D" parent="."]
+position = Vector3(166.5, 6, -78)
+mesh = SubResource("Lake")
+cast_shadow = 0
+gi_mode = 0
+
+[node name="Camper" type="StaticBody3D" parent="."]
+position = Vector3(-135, 22.24633, 134)
+rotation = Vector3(0, 0.62, 0)
+collision_layer = 2
+collision_mask = 4
+
+[node name="Model" parent="Camper" instance=ExtResource("6_trailer")]
+position = Vector3(0, -0.00072, 0)
+scale = Vector3(6.608, 6.608, 6.608)
+
+[node name="Body" type="CollisionShape3D" parent="Camper"]
+position = Vector3(0, 1.6016, -0.47152)
+shape = SubResource("CaravanBody")
+
+[node name="Wheels" type="CollisionShape3D" parent="Camper"]
+position = Vector3(0, 0.4144, -0.448)
+shape = SubResource("Axle")
+
+[node name="Hitch" type="CollisionShape3D" parent="Camper"]
+position = Vector3(0.056, 0.3584, 2.8)
+shape = SubResource("Drawbar")
+
+[node name="Player" parent="." instance=ExtResource("7_player")]
+script = ExtResource("11")
+collision_mask = 27
+position = Vector3(-138.8431, 22.28, 138.3409)
+rotation = Vector3(0, -0.836, 0)
+
+[node name="Atlas" parent="." instance=ExtResource("9")]
+
+[node name="Forest" parent="." instance=ExtResource("10")]
+
+[node name="P2" parent="." instance=ExtResource("12")]
+
+[node name="P5" parent="." instance=ExtResource("13")]
+
+[node name="Camp" type="Node3D" parent="."]
+script = ExtResource("14")

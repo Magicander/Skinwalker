@@ -1,0 +1,328 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/Hub_00.res" id="1_rool7"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/Hub_00_Iron.res" id="2_megfi"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_00.res" id="3_slhtg"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_00_Iron.res" id="4_vq3kj"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_01.res" id="5_4m3ox"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_01_Iron.res" id="6_u3fr1"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_02.res" id="7_o62di"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_02_Iron.res" id="8_0v4hk"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_03.res" id="9_4ychs"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_03_Iron.res" id="10_giklk"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_04.res" id="11_aa742"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_04_Iron.res" id="12_rcpbk"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_05.res" id="13_eqf2m"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_05_Iron.res" id="14_oenxc"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_06.res" id="15_ma4b2"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_06_Iron.res" id="16_i2568"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_07.res" id="17_il6eu"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_07_Iron.res" id="18_kxwme"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_08.res" id="19_v50cc"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_08_Iron.res" id="20_tp2d5"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_09.res" id="21_vm1bj"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_09_Iron.res" id="22_kqos1"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_10.res" id="23_8skxx"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_10_Iron.res" id="24_ae2m6"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_11.res" id="25_x0lc8"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_11_Iron.res" id="26_ebd14"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_12.res" id="27_8s3k0"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_E_12_Iron.res" id="28_uyot1"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_00.res" id="29_v337p"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_00_Iron.res" id="30_56n3g"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_01.res" id="31_bqlpl"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_01_Iron.res" id="32_j73q0"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_02.res" id="33_d2qg8"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_02_Iron.res" id="34_5bomf"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_03.res" id="35_0qqt3"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_03_Iron.res" id="36_yngiq"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_04.res" id="37_t4a3c"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_04_Iron.res" id="38_ikugy"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_05.res" id="39_4sj25"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_05_Iron.res" id="40_r1l67"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_06.res" id="41_qh0qo"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_06_Iron.res" id="42_3q710"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_07.res" id="43_jf3oj"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R06_N_07_Iron.res" id="44_7b4wp"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_00.res" id="45_mvsju"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_00_Iron.res" id="46_eqkkc"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_01.res" id="47_dkgqx"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_01_Iron.res" id="48_d7xr6"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_02.res" id="49_1lksf"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_02_Iron.res" id="50_x7e7w"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_03.res" id="51_ot3f7"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_03_Iron.res" id="52_b5g0o"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_04.res" id="53_et5t1"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_04_Iron.res" id="54_263vk"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_05.res" id="55_dxm04"]
+[ext_resource type="ArrayMesh" path="res://maps/krucze/etap31/wood/R07_W_05_Iron.res" id="56_86rh2"]
+[ext_resource type="Shape3D" path="res://maps/krucze/etap31/wood/P5_walk.res" id="57_q14cg"]
+[ext_resource type="Shape3D" path="res://maps/krucze/etap31/wood/P5_barrier.res" id="58_o7rhb"]
+
+[node name="P5" type="Node3D" unique_id=831423736]
+
+[node name="Hub_00" type="MeshInstance3D" parent="." unique_id=1086751357]
+mesh = ExtResource("1_rool7")
+
+[node name="Hub_00_Iron" type="MeshInstance3D" parent="." unique_id=1229745007]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("2_megfi")
+
+[node name="R06_E_00" type="MeshInstance3D" parent="." unique_id=337632561]
+mesh = ExtResource("3_slhtg")
+
+[node name="R06_E_00_Iron" type="MeshInstance3D" parent="." unique_id=1969367454]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("4_vq3kj")
+
+[node name="R06_E_01" type="MeshInstance3D" parent="." unique_id=1825028979]
+mesh = ExtResource("5_4m3ox")
+
+[node name="R06_E_01_Iron" type="MeshInstance3D" parent="." unique_id=652131014]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("6_u3fr1")
+
+[node name="R06_E_02" type="MeshInstance3D" parent="." unique_id=1379640903]
+mesh = ExtResource("7_o62di")
+
+[node name="R06_E_02_Iron" type="MeshInstance3D" parent="." unique_id=972722447]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("8_0v4hk")
+
+[node name="R06_E_03" type="MeshInstance3D" parent="." unique_id=972576772]
+mesh = ExtResource("9_4ychs")
+
+[node name="R06_E_03_Iron" type="MeshInstance3D" parent="." unique_id=2115488536]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("10_giklk")
+
+[node name="R06_E_04" type="MeshInstance3D" parent="." unique_id=1825669737]
+mesh = ExtResource("11_aa742")
+
+[node name="R06_E_04_Iron" type="MeshInstance3D" parent="." unique_id=789950289]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("12_rcpbk")
+
+[node name="R06_E_05" type="MeshInstance3D" parent="." unique_id=2118056655]
+mesh = ExtResource("13_eqf2m")
+
+[node name="R06_E_05_Iron" type="MeshInstance3D" parent="." unique_id=913928745]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("14_oenxc")
+
+[node name="R06_E_06" type="MeshInstance3D" parent="." unique_id=2133254393]
+mesh = ExtResource("15_ma4b2")
+
+[node name="R06_E_06_Iron" type="MeshInstance3D" parent="." unique_id=1609508934]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("16_i2568")
+
+[node name="R06_E_07" type="MeshInstance3D" parent="." unique_id=1446966200]
+mesh = ExtResource("17_il6eu")
+
+[node name="R06_E_07_Iron" type="MeshInstance3D" parent="." unique_id=788321181]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("18_kxwme")
+
+[node name="R06_E_08" type="MeshInstance3D" parent="." unique_id=1861797408]
+mesh = ExtResource("19_v50cc")
+
+[node name="R06_E_08_Iron" type="MeshInstance3D" parent="." unique_id=303992073]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("20_tp2d5")
+
+[node name="R06_E_09" type="MeshInstance3D" parent="." unique_id=923955550]
+mesh = ExtResource("21_vm1bj")
+
+[node name="R06_E_09_Iron" type="MeshInstance3D" parent="." unique_id=1059446548]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("22_kqos1")
+
+[node name="R06_E_10" type="MeshInstance3D" parent="." unique_id=1245063509]
+mesh = ExtResource("23_8skxx")
+
+[node name="R06_E_10_Iron" type="MeshInstance3D" parent="." unique_id=1912659590]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("24_ae2m6")
+
+[node name="R06_E_11" type="MeshInstance3D" parent="." unique_id=796466863]
+mesh = ExtResource("25_x0lc8")
+
+[node name="R06_E_11_Iron" type="MeshInstance3D" parent="." unique_id=1033258688]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("26_ebd14")
+
+[node name="R06_E_12" type="MeshInstance3D" parent="." unique_id=1072221871]
+mesh = ExtResource("27_8s3k0")
+
+[node name="R06_E_12_Iron" type="MeshInstance3D" parent="." unique_id=677798962]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("28_uyot1")
+
+[node name="R06_N_00" type="MeshInstance3D" parent="." unique_id=1361381359]
+mesh = ExtResource("29_v337p")
+
+[node name="R06_N_00_Iron" type="MeshInstance3D" parent="." unique_id=473132038]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("30_56n3g")
+
+[node name="R06_N_01" type="MeshInstance3D" parent="." unique_id=95676928]
+mesh = ExtResource("31_bqlpl")
+
+[node name="R06_N_01_Iron" type="MeshInstance3D" parent="." unique_id=163055489]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("32_j73q0")
+
+[node name="R06_N_02" type="MeshInstance3D" parent="." unique_id=229629747]
+mesh = ExtResource("33_d2qg8")
+
+[node name="R06_N_02_Iron" type="MeshInstance3D" parent="." unique_id=405590227]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("34_5bomf")
+
+[node name="R06_N_03" type="MeshInstance3D" parent="." unique_id=916958065]
+mesh = ExtResource("35_0qqt3")
+
+[node name="R06_N_03_Iron" type="MeshInstance3D" parent="." unique_id=1840698230]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("36_yngiq")
+
+[node name="R06_N_04" type="MeshInstance3D" parent="." unique_id=1115075114]
+mesh = ExtResource("37_t4a3c")
+
+[node name="R06_N_04_Iron" type="MeshInstance3D" parent="." unique_id=412536527]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("38_ikugy")
+
+[node name="R06_N_05" type="MeshInstance3D" parent="." unique_id=671329021]
+mesh = ExtResource("39_4sj25")
+
+[node name="R06_N_05_Iron" type="MeshInstance3D" parent="." unique_id=452776603]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("40_r1l67")
+
+[node name="R06_N_06" type="MeshInstance3D" parent="." unique_id=2098315336]
+mesh = ExtResource("41_qh0qo")
+
+[node name="R06_N_06_Iron" type="MeshInstance3D" parent="." unique_id=1788553217]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("42_3q710")
+
+[node name="R06_N_07" type="MeshInstance3D" parent="." unique_id=1997886834]
+mesh = ExtResource("43_jf3oj")
+
+[node name="R06_N_07_Iron" type="MeshInstance3D" parent="." unique_id=924278521]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("44_7b4wp")
+
+[node name="R07_W_00" type="MeshInstance3D" parent="." unique_id=179029976]
+mesh = ExtResource("45_mvsju")
+
+[node name="R07_W_00_Iron" type="MeshInstance3D" parent="." unique_id=1647985482]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("46_eqkkc")
+
+[node name="R07_W_01" type="MeshInstance3D" parent="." unique_id=1163615026]
+mesh = ExtResource("47_dkgqx")
+
+[node name="R07_W_01_Iron" type="MeshInstance3D" parent="." unique_id=758059614]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("48_d7xr6")
+
+[node name="R07_W_02" type="MeshInstance3D" parent="." unique_id=673661055]
+mesh = ExtResource("49_1lksf")
+
+[node name="R07_W_02_Iron" type="MeshInstance3D" parent="." unique_id=1638893434]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("50_x7e7w")
+
+[node name="R07_W_03" type="MeshInstance3D" parent="." unique_id=1210050668]
+mesh = ExtResource("51_ot3f7")
+
+[node name="R07_W_03_Iron" type="MeshInstance3D" parent="." unique_id=929257478]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("52_b5g0o")
+
+[node name="R07_W_04" type="MeshInstance3D" parent="." unique_id=1659137546]
+mesh = ExtResource("53_et5t1")
+
+[node name="R07_W_04_Iron" type="MeshInstance3D" parent="." unique_id=1668308924]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("54_263vk")
+
+[node name="R07_W_05" type="MeshInstance3D" parent="." unique_id=622484524]
+mesh = ExtResource("55_dxm04")
+
+[node name="R07_W_05_Iron" type="MeshInstance3D" parent="." unique_id=835337549]
+cast_shadow = 0
+visibility_range_end = 14.0
+visibility_range_end_margin = 2.0
+mesh = ExtResource("56_86rh2")
+
+[node name="walk" type="StaticBody3D" parent="." unique_id=262503045 groups=["walkable_deck"]]
+collision_layer = 8
+collision_mask = 4
+
+[node name="@CollisionShape3D@4" type="CollisionShape3D" parent="walk" unique_id=1126098990]
+shape = ExtResource("57_q14cg")
+
+[node name="barrier" type="StaticBody3D" parent="." unique_id=2065407410]
+collision_layer = 16
+collision_mask = 4
+
+[node name="@CollisionShape3D@5" type="CollisionShape3D" parent="barrier" unique_id=1984819140]
+shape = ExtResource("58_o7rhb")

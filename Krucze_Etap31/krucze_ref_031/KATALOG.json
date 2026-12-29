@@ -1,0 +1,2143 @@
+{
+  "models": [
+    {
+      "path": "res://assets/krucze/bushes/bush_models_pack_gameready_lods.glb",
+      "meshes": 92,
+      "triangles": 23301,
+      "images": 52,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/bushes/real_bush.glb",
+      "meshes": 9,
+      "triangles": 472,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/bushes/shrub_01_2k.gltf/shrub_01_2k.gltf",
+      "meshes": 1,
+      "triangles": 156012,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/free_rock_assets_pack.glb",
+      "meshes": 17,
+      "triangles": 5740,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/mossy_rocks_low_poly.glb",
+      "meshes": 1,
+      "triangles": 2506,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/pine_cone_low_poly.glb",
+      "meshes": 1,
+      "triangles": 1320,
+      "images": 0,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/realistic_cracked_tree_game-ready_prop.glb",
+      "meshes": 1,
+      "triangles": 3309,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/realistic_fern_plant_bush.glb",
+      "meshes": 4,
+      "triangles": 924,
+      "images": 1,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/realistic_hd_common_polypody_fern_2055.glb",
+      "meshes": 3,
+      "triangles": 5950,
+      "images": 7,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/realistic_mushroom_pack_hd_free.glb",
+      "meshes": 8,
+      "triangles": 8428,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/realistic_tree.glb",
+      "meshes": 3,
+      "triangles": 19921,
+      "images": 7,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/reed_plants_pack.glb",
+      "meshes": 10,
+      "triangles": 1619,
+      "images": 4,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/small_ground_stone_pebble.glb",
+      "meshes": 1,
+      "triangles": 388,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/small_log__photogrammetry_3d_game-ready_asset.glb",
+      "meshes": 1,
+      "triangles": 15212,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/details/sticks.glb",
+      "meshes": 9,
+      "triangles": 12820,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/forest/models/five_birch_trees_pack_lowpoly_lods.glb",
+      "meshes": 30,
+      "triangles": 136008,
+      "images": 4,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/forest/models/grass_medium_01_2k.gltf/grass_medium_01_2k.gltf",
+      "meshes": 17,
+      "triangles": 24730,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/forest/models/root_cluster_01_2k.gltf/root_cluster_01_2k.gltf",
+      "meshes": 1,
+      "triangles": 225261,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/forest/models/shrub_04_2k.gltf/shrub_04_2k.gltf",
+      "meshes": 1,
+      "triangles": 27327,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/forest/models/tree_small_02_2k.gltf/tree_small_02_2k.gltf",
+      "meshes": 1,
+      "triangles": 2062487,
+      "images": 9,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/forest/preview_sources/forest_floor_2k/forest_floor_2k.gltf",
+      "meshes": 1,
+      "triangles": 107390,
+      "images": 3,
+      "missing": [
+        "textures/forest_floor_nor_gl_2k.jpg",
+        "textures/forest_floor_diff_2k.jpg",
+        "textures/forest_floor_arm_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/preview_sources/forest_ground_04_2k/forest_ground_04_2k.gltf",
+      "meshes": 1,
+      "triangles": 107390,
+      "images": 3,
+      "missing": [
+        "textures/forest_ground_04_nor_gl_2k.jpg",
+        "textures/forest_ground_04_diff_2k.jpg",
+        "textures/forest_ground_04_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/preview_sources/forest_ground_06_2k/forest_ground_06_2k.gltf",
+      "meshes": 1,
+      "triangles": 107390,
+      "images": 3,
+      "missing": [
+        "textures/forest_ground_06_nor_gl_2k.jpg",
+        "textures/forest_ground_06_diff_2k.jpg",
+        "textures/forest_ground_06_arm_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/preview_sources/forrest_ground_03_2k/forrest_ground_03_2k.gltf",
+      "meshes": 1,
+      "triangles": 107390,
+      "images": 3,
+      "missing": [
+        "textures/forrest_ground_03_nor_gl_2k.jpg",
+        "textures/forrest_ground_03_diff_2k.jpg",
+        "textures/forrest_ground_03_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/preview_sources/river_small_rocks_2k/river_small_rocks_2k.gltf",
+      "meshes": 1,
+      "triangles": 107390,
+      "images": 3,
+      "missing": [
+        "textures/river_small_rocks_nor_gl_2k.jpg",
+        "textures/river_small_rocks_diff_2k.jpg",
+        "textures/river_small_rocks_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/roads/aerial_mud_1_2k.gltf~/aerial_mud_1_2k.gltf",
+      "meshes": 1,
+      "triangles": 107390,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://assets/krucze/wood/rough_wood_2k/rough_wood_2k.gltf",
+      "meshes": 1,
+      "triangles": 107390,
+      "images": 3,
+      "missing": [
+        "textures/rough_wood_nor_gl_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/wood/weathered_planks_2k/weathered_planks_2k.gltf",
+      "meshes": 1,
+      "triangles": 107390,
+      "images": 3,
+      "missing": [
+        "textures/weathered_planks_nor_gl_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Branches/dry_branches_medium_01/dry_branches_medium_01_1k.gltf",
+      "meshes": 3,
+      "triangles": 16803,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Logs/dead_tree_trunk_02_2k.gltf/dead_tree_trunk_02_2k.gltf",
+      "meshes": 1,
+      "triangles": 83128,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Logs/pine_roots_2k.gltf/pine_roots_2k.gltf",
+      "meshes": 2,
+      "triangles": 162693,
+      "images": 6,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_01/tree_stump_01_1k.gltf",
+      "meshes": 1,
+      "triangles": 41046,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_02/tree_stump_02_1k.gltf",
+      "meshes": 1,
+      "triangles": 62345,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/Large/rock_moss_set_02/rock_moss_set_02_1k.gltf",
+      "meshes": 7,
+      "triangles": 57647,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/Medium/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+      "meshes": 6,
+      "triangles": 63127,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/mountain_rock_01.glb",
+      "meshes": 1,
+      "triangles": 47250,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/rock_face_01_2k.gltf/rock_face_01_2k.gltf",
+      "meshes": 1,
+      "triangles": 20174,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/rock_face_02_2k.gltf/rock_face_02_2k.gltf",
+      "meshes": 1,
+      "triangles": 29566,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/Small/rock_07/rock_07_1k.gltf",
+      "meshes": 1,
+      "triangles": 14844,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Rocks/Small/rock_09/rock_09_1k.gltf",
+      "meshes": 1,
+      "triangles": 12416,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/FallenTrees/dead_tree_trunk/dead_tree_trunk_1k.gltf",
+      "meshes": 1,
+      "triangles": 101802,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged.glb",
+      "meshes": 12,
+      "triangles": 146274,
+      "images": 22,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite.glb",
+      "meshes": 12,
+      "triangles": 107579,
+      "images": 22,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old.glb",
+      "meshes": 16,
+      "triangles": 185268,
+      "images": 27,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite.glb",
+      "meshes": 16,
+      "triangles": 142087,
+      "images": 27,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile.glb",
+      "meshes": 11,
+      "triangles": 76941,
+      "images": 19,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite.glb",
+      "meshes": 11,
+      "triangles": 54542,
+      "images": 19,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest.glb",
+      "meshes": 13,
+      "triangles": 67069,
+      "images": 24,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite.glb",
+      "meshes": 13,
+      "triangles": 29401,
+      "images": 24,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling.glb",
+      "meshes": 3,
+      "triangles": 12249,
+      "images": 6,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_lite.glb",
+      "meshes": 3,
+      "triangles": 6756,
+      "images": 6,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/pine_tree_01_2k.gltf",
+      "meshes": 3,
+      "triangles": 17182252,
+      "images": 12,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods.glb",
+      "meshes": 107,
+      "triangles": 127813,
+      "images": 38,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/3_pine_bushes.glb",
+      "meshes": 3,
+      "triangles": 1052,
+      "images": 1,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush.glb",
+      "meshes": 7,
+      "triangles": 135433,
+      "images": 9,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite.glb",
+      "meshes": 7,
+      "triangles": 114598,
+      "images": 9,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_02/shrub_02_1k.gltf",
+      "meshes": 4,
+      "triangles": 27254,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_03/shrub_03_1k.gltf",
+      "meshes": 4,
+      "triangles": 8287,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Ferns/fern_02/fern_02_1k.gltf",
+      "meshes": 4,
+      "triangles": 6232,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps.glb",
+      "meshes": 9,
+      "triangles": 81242,
+      "images": 16,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite.glb",
+      "meshes": 9,
+      "triangles": 4868,
+      "images": 16,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_reeds.glb",
+      "meshes": 2,
+      "triangles": 1303,
+      "images": 4,
+      "missing": []
+    },
+    {
+      "path": "res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/moss_01_1k.gltf",
+      "meshes": 12,
+      "triangles": 204,
+      "images": 3,
+      "missing": []
+    },
+    {
+      "path": "res://props/camper/Kamper_1_wersja.glb",
+      "meshes": 735,
+      "triangles": 9545416,
+      "images": 29,
+      "missing": []
+    },
+    {
+      "path": "res://props/camper/Kamper_1_wersja_optimized.glb",
+      "meshes": 138,
+      "triangles": 1079547,
+      "images": 30,
+      "missing": []
+    },
+    {
+      "path": "res://props/camper.glb",
+      "meshes": 1,
+      "triangles": 149997,
+      "images": 3,
+      "missing": []
+    }
+  ],
+  "images": [
+    "res://assets/krucze/bushes/shrub_01_2k.gltf/textures/shrub_01_arm_2k.jpg",
+    "res://assets/krucze/bushes/shrub_01_2k.gltf/textures/shrub_01_diff_2k.jpg",
+    "res://assets/krucze/bushes/shrub_01_2k.gltf/textures/shrub_01_nor_gl_2k.jpg",
+    "res://assets/krucze/forest/models/five_birch_trees_pack_lowpoly_lods_0.png",
+    "res://assets/krucze/forest/models/five_birch_trees_pack_lowpoly_lods_1.png",
+    "res://assets/krucze/forest/models/five_birch_trees_pack_lowpoly_lods_2.png",
+    "res://assets/krucze/forest/models/five_birch_trees_pack_lowpoly_lods_3.png",
+    "res://assets/krucze/forest/models/grass_medium_01_2k.gltf/textures/grass_medium_01_arm_2k.jpg",
+    "res://assets/krucze/forest/models/grass_medium_01_2k.gltf/textures/grass_medium_01_diff_2k.jpg",
+    "res://assets/krucze/forest/models/grass_medium_01_2k.gltf/textures/grass_medium_01_nor_gl_2k.jpg",
+    "res://assets/krucze/forest/models/root_cluster_01_2k.gltf/textures/root_cluster_01_arm_2k.jpg",
+    "res://assets/krucze/forest/models/root_cluster_01_2k.gltf/textures/root_cluster_01_diff_2k.jpg",
+    "res://assets/krucze/forest/models/root_cluster_01_2k.gltf/textures/root_cluster_01_nor_gl_2k.jpg",
+    "res://assets/krucze/forest/models/shrub_04_2k.gltf/textures/shrub_04_arm_2k.jpg",
+    "res://assets/krucze/forest/models/shrub_04_2k.gltf/textures/shrub_04_diff_2k.jpg",
+    "res://assets/krucze/forest/models/shrub_04_2k.gltf/textures/shrub_04_nor_gl_2k.jpg",
+    "res://assets/krucze/forest/models/tree_small_02_2k.gltf/textures/tree_small_02_arm_2k.jpg",
+    "res://assets/krucze/forest/models/tree_small_02_2k.gltf/textures/tree_small_02_branch_arm_2k.jpg",
+    "res://assets/krucze/forest/models/tree_small_02_2k.gltf/textures/tree_small_02_branch_diff_2k.jpg",
+    "res://assets/krucze/forest/models/tree_small_02_2k.gltf/textures/tree_small_02_branch_nor_gl_2k.jpg",
+    "res://assets/krucze/forest/models/tree_small_02_2k.gltf/textures/tree_small_02_diff_2k.jpg",
+    "res://assets/krucze/forest/models/tree_small_02_2k.gltf/textures/tree_small_02_leaves_arm_2k.jpg",
+    "res://assets/krucze/forest/models/tree_small_02_2k.gltf/textures/tree_small_02_leaves_diff_2k.jpg",
+    "res://assets/krucze/forest/models/tree_small_02_2k.gltf/textures/tree_small_02_leaves_nor_gl_2k.jpg",
+    "res://assets/krucze/forest/models/tree_small_02_2k.gltf/textures/tree_small_02_nor_gl_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_disp_2k.png",
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/forest_floor_2k/textures/forest_floor_rough_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_disp_2k.png",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/forest_ground_04_2k/textures/forest_ground_04_rough_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_disp_2k.png",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/forest_ground_06_2k/textures/forest_ground_06_rough_2k.jpg",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_disp_2k.png",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/forrest_ground_03_2k/textures/forrest_ground_03_rough_2k.jpg",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_ao_2k.jpg",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_diff_2k.jpg",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_disp_2k.png",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_nor_gl_2k.png",
+    "res://assets/krucze/forest/textures/river_small_rocks_2k/textures/river_small_rocks_rough_2k.jpg",
+    "res://assets/krucze/roads/aerial_mud_1_2k.gltf~/textures/aerial_mud_1_diff_2k.jpg",
+    "res://assets/krucze/roads/aerial_mud_1_2k.gltf~/textures/aerial_mud_1_nor_gl_2k.jpg",
+    "res://assets/krucze/roads/aerial_mud_1_2k.gltf~/textures/aerial_mud_1_rough_2k.jpg",
+    "res://assets/krucze/roads/Gravel033_2K-PNG/Gravel033.png",
+    "res://assets/krucze/roads/Gravel033_2K-PNG/Gravel033_2K-PNG_AmbientOcclusion.png",
+    "res://assets/krucze/roads/Gravel033_2K-PNG/Gravel033_2K-PNG_Color.png",
+    "res://assets/krucze/roads/Gravel033_2K-PNG/Gravel033_2K-PNG_Displacement.png",
+    "res://assets/krucze/roads/Gravel033_2K-PNG/Gravel033_2K-PNG_NormalDX.png",
+    "res://assets/krucze/roads/Gravel033_2K-PNG/Gravel033_2K-PNG_NormalGL.png",
+    "res://assets/krucze/roads/Gravel033_2K-PNG/Gravel033_2K-PNG_Roughness.png",
+    "res://assets/krucze/wood/rough_wood_2k/textures/rough_wood_ao_2k.jpg",
+    "res://assets/krucze/wood/rough_wood_2k/textures/rough_wood_diff_2k.jpg",
+    "res://assets/krucze/wood/rough_wood_2k/textures/rough_wood_disp_2k.png",
+    "res://assets/krucze/wood/rough_wood_2k/textures/rough_wood_nor_gl_2k.png",
+    "res://assets/krucze/wood/rough_wood_2k/textures/rough_wood_rough_2k.jpg",
+    "res://assets/krucze/wood/weathered_planks_2k/textures/weathered_planks_ao_2k.jpg",
+    "res://assets/krucze/wood/weathered_planks_2k/textures/weathered_planks_diff_2k.jpg",
+    "res://assets/krucze/wood/weathered_planks_2k/textures/weathered_planks_disp_2k.png",
+    "res://assets/krucze/wood/weathered_planks_2k/textures/weathered_planks_nor_gl_2k.png",
+    "res://assets/krucze/wood/weathered_planks_2k/textures/weathered_planks_rough_2k.jpg",
+    "res://assets/terrain/ground037_alb_ht.png",
+    "res://assets/terrain/ground037_nrm_rgh.png",
+    "res://assets/terrain/rock023_alb_ht.png",
+    "res://assets/terrain/rock023_nrm_rgh.png",
+    "res://Environment/ForestAssetLibrary/_source/textures/Grass001/Grass001.png",
+    "res://Environment/ForestAssetLibrary/_source/textures/Grass001/Grass001_2K-JPG_AmbientOcclusion.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Grass001/Grass001_2K-JPG_Color.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Grass001/Grass001_2K-JPG_Displacement.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Grass001/Grass001_2K-JPG_NormalDX.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Grass001/Grass001_2K-JPG_NormalGL.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Grass001/Grass001_2K-JPG_Roughness.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground033/Ground033.png",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground033/Ground033_2K-JPG_AmbientOcclusion.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground033/Ground033_2K-JPG_Color.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground033/Ground033_2K-JPG_Displacement.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground033/Ground033_2K-JPG_NormalDX.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground033/Ground033_2K-JPG_NormalGL.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground033/Ground033_2K-JPG_Roughness.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground037/Ground037.png",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground037/Ground037_2K-JPG_AmbientOcclusion.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground037/Ground037_2K-JPG_Color.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground037/Ground037_2K-JPG_Displacement.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground037/Ground037_2K-JPG_NormalDX.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground037/Ground037_2K-JPG_NormalGL.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground037/Ground037_2K-JPG_Roughness.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground048/Ground048.png",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground048/Ground048_2K-JPG_AmbientOcclusion.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground048/Ground048_2K-JPG_Color.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground048/Ground048_2K-JPG_Displacement.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground048/Ground048_2K-JPG_NormalDX.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground048/Ground048_2K-JPG_NormalGL.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Ground048/Ground048_2K-JPG_Roughness.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Moss001/Moss001.png",
+    "res://Environment/ForestAssetLibrary/_source/textures/Moss001/Moss001_2K-JPG_AmbientOcclusion.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Moss001/Moss001_2K-JPG_Color.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Moss001/Moss001_2K-JPG_Displacement.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Moss001/Moss001_2K-JPG_NormalDX.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Moss001/Moss001_2K-JPG_NormalGL.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Moss001/Moss001_2K-JPG_Roughness.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock023/Rock023.png",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock023/Rock023_2K-JPG_AmbientOcclusion.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock023/Rock023_2K-JPG_Color.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock023/Rock023_2K-JPG_Displacement.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock023/Rock023_2K-JPG_NormalDX.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock023/Rock023_2K-JPG_NormalGL.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock023/Rock023_2K-JPG_Roughness.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock030/Rock030.png",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock030/Rock030_2K-JPG_AmbientOcclusion.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock030/Rock030_2K-JPG_Color.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock030/Rock030_2K-JPG_Displacement.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock030/Rock030_2K-JPG_NormalDX.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock030/Rock030_2K-JPG_NormalGL.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Rock030/Rock030_2K-JPG_Roughness.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Snow001/Snow001.png",
+    "res://Environment/ForestAssetLibrary/_source/textures/Snow001/Snow001_2K-JPG_Color.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Snow001/Snow001_2K-JPG_Displacement.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Snow001/Snow001_2K-JPG_NormalDX.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Snow001/Snow001_2K-JPG_NormalGL.jpg",
+    "res://Environment/ForestAssetLibrary/_source/textures/Snow001/Snow001_2K-JPG_Roughness.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Branches/dry_branches_medium_01/textures/dry_branches_medium_01_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Branches/dry_branches_medium_01/textures/dry_branches_medium_01_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Branches/dry_branches_medium_01/textures/dry_branches_medium_01_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/dead_tree_trunk_02_2k.gltf/textures/dead_tree_trunk_02_arm_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/dead_tree_trunk_02_2k.gltf/textures/dead_tree_trunk_02_diff_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/dead_tree_trunk_02_2k.gltf/textures/dead_tree_trunk_02_nor_gl_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/pine_roots_2k.gltf/textures/pine_roots_a_arm_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/pine_roots_2k.gltf/textures/pine_roots_a_diff_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/pine_roots_2k.gltf/textures/pine_roots_a_nor_gl_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/pine_roots_2k.gltf/textures/pine_roots_b_arm_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/pine_roots_2k.gltf/textures/pine_roots_b_diff_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/pine_roots_2k.gltf/textures/pine_roots_b_nor_gl_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_01/textures/tree_stump_01_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_01/textures/tree_stump_01_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_01/textures/tree_stump_01_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_02/textures/tree_stump_02_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_02/textures/tree_stump_02_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Debris/Logs/tree_stump_02/textures/tree_stump_02_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Grass001_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Grass002_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Grass008_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground033_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground037_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Ground048_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Moss001_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock023_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Rock030_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/AlbedoHeight/Snow001_AlbedoHeight.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Grass001_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Grass002_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Grass008_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground033_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground037_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Ground048_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Moss001_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock023_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Rock030_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/PackedTerrainTextures/NormalAO_Roughness/Snow001_NormalAORoughness.png",
+    "res://Environment/ForestAssetLibrary/Previews/Grass001_preview.png",
+    "res://Environment/ForestAssetLibrary/Previews/Ground033_preview.png",
+    "res://Environment/ForestAssetLibrary/Previews/Ground037_preview.png",
+    "res://Environment/ForestAssetLibrary/Previews/Ground048_preview.png",
+    "res://Environment/ForestAssetLibrary/Previews/Moss001_preview.png",
+    "res://Environment/ForestAssetLibrary/Previews/Rock023_preview.png",
+    "res://Environment/ForestAssetLibrary/Previews/Rock030_preview.png",
+    "res://Environment/ForestAssetLibrary/Previews/Snow001_preview.png",
+    "res://Environment/ForestAssetLibrary/Rocks/Large/rock_moss_set_02/textures/rock_moss_set_02_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Large/rock_moss_set_02/textures/rock_moss_set_02_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Large/rock_moss_set_02/textures/rock_moss_set_02_rough_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Medium/rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Medium/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Medium/rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/mountain_rock_01_mountain_rock_01_basecolor.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/mountain_rock_01_mountain_rock_01_normal.png",
+    "res://Environment/ForestAssetLibrary/Rocks/mountain_rock_01_mountain_rock_01_rm.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/rock_face_01_2k.gltf/textures/rock_face_01_arm_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/rock_face_01_2k.gltf/textures/rock_face_01_diff_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/rock_face_01_2k.gltf/textures/rock_face_01_nor_gl_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/rock_face_02_2k.gltf/textures/rock_face_02_arm_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/rock_face_02_2k.gltf/textures/rock_face_02_diff_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/rock_face_02_2k.gltf/textures/rock_face_02_nor_gl_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Small/rock_07/textures/rock_07_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Small/rock_07/textures/rock_07_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Small/rock_07/textures/rock_07_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Small/rock_09/textures/rock_09_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Small/rock_09/textures/rock_09_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Rocks/Small/rock_09/textures/rock_09_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/ForestFloor/Ground037/albedo.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/ForestFloor/Ground037/ao.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/ForestFloor/Ground037/height.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/ForestFloor/Ground037/normal_gl.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/ForestFloor/Ground037/roughness.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Grass/Grass001/albedo.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Grass/Grass001/ao.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Grass/Grass001/height.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Grass/Grass001/normal_gl.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Grass/Grass001/roughness.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Ground/Ground033/albedo.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Ground/Ground033/ao.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Ground/Ground033/height.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Ground/Ground033/normal_gl.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Ground/Ground033/roughness.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Moss/Moss001/albedo.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Moss/Moss001/ao.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Moss/Moss001/height.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Moss/Moss001/normal_gl.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Moss/Moss001/roughness.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Mud/Ground048/albedo.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Mud/Ground048/ao.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Mud/Ground048/height.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Mud/Ground048/normal_gl.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Mud/Ground048/roughness.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock023/albedo.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock023/ao.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock023/height.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock023/normal_gl.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock023/roughness.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock030/albedo.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock030/ao.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock030/height.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock030/normal_gl.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Rocks/Rock030/roughness.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Snow/Snow001/albedo.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Snow/Snow001/height.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Snow/Snow001/normal_gl.jpg",
+    "res://Environment/ForestAssetLibrary/Textures/Snow/Snow001/roughness.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/FallenTrees/dead_tree_trunk/textures/dead_tree_trunk_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/FallenTrees/dead_tree_trunk/textures/dead_tree_trunk_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/FallenTrees/dead_tree_trunk/textures/dead_tree_trunk_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_10.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_11.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_12.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_13.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_14.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_15.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_16.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_17.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_18.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_19.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_20.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_21.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_6.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_7.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_8.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_9.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_10.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_11.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_12.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_13.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_14.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_15.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_16.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_17.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_18.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_19.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_20.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_21.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_6.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_7.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_8.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_14m_damaged_lite_9.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_10.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_11.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_12.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_13.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_14.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_15.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_16.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_17.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_18.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_19.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_20.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_21.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_22.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_23.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_24.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_25.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_26.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_6.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_7.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_8.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_9.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_10.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_11.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_12.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_13.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_14.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_15.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_16.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_17.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_18.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_19.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_20.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_21.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_22.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_23.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_24.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_25.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_26.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_6.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_7.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_8.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_27m_old_lite_9.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_10.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_11.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_12.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_13.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_14.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_15.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_16.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_17.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_18.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_6.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_7.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_8.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_9.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_10.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_11.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_12.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_13.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_14.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_15.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_16.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_17.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_18.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_6.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_7.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_8.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_6m_juvenile_lite_9.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_10.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_11.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_12.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_13.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_14.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_15.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_16.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_17.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_18.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_19.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_20.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_21.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_22.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_23.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_6.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_7.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_8.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_9.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_10.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_11.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_12.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_13.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_14.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_15.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_16.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_17.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_18.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_19.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_20.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_21.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_22.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_23.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_6.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_7.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_8.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_7m_forest_lite_9.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_lite_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_lite_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_lite_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_lite_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_lite_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/NorwaySpruce/source/spruce_maxwell_sapling_lite_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_bark_arm_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_bark_diff_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_bark_nor_gl_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_trunk_a_arm_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_trunk_a_diff_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_trunk_a_nor_gl_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_trunk_b_arm_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_trunk_b_diff_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_trunk_b_nor_gl_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_twig_arm_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_twig_diff_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_tree_01_2k.gltf/textures/pine_tree_01_twig_nor_gl_2k.jpg",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_0.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_1.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_10.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_11.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_12.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_13.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_14.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_15.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_16.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_17.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_18.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_19.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_2.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_20.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_21.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_22.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_23.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_24.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_25.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_26.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_27.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_28.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_29.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_3.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_30.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_31.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_32.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_33.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_34.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_35.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_36.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_37.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_4.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_5.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_6.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_7.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_8.png",
+    "res://Environment/ForestAssetLibrary/Trees/pine_trees_pack_lowpoly_game_ready_lods_9.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/3_pine_bushes_0.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_0.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_1.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_2.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_3.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_4.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_5.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_6.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_7.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_8.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite_0.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite_1.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite_2.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite_3.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite_4.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite_5.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite_6.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite_7.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/photorealistic_bush_lite_8.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_02/textures/shrub_02_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_02/textures/shrub_02_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_02/textures/shrub_02_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_03/textures/shrub_03_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_03/textures/shrub_03_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Bushes/shrub_03/textures/shrub_03_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Ferns/fern_02/textures/fern_02_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Ferns/fern_02/textures/fern_02_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Ferns/fern_02/textures/fern_02_nor_gl_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_0.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_1.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_10.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_11.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_12.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_13.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_14.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_15.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_2.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_3.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_4.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_5.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_6.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_7.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_8.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_9.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_0.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_1.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_10.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_11.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_12.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_13.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_14.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_15.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_2.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_3.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_4.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_5.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_6.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_7.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_8.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_clumps_lite_9.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_reeds_0.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_reeds_1.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_reeds_2.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Grass/grass_reeds_3.png",
+    "res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_arm_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_diff_1k.jpg",
+    "res://Environment/ForestAssetLibrary/Vegetation/Moss/moss_01/textures/moss_01_nor_gl_1k.jpg",
+    "res://props/camper/Kamper_1_wersja_42e70a83-5972-4b6e-aad6-e2debc229f74_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_42e70a83-5972-4b6e-aad6-e2debc229f74_normal.png",
+    "res://props/camper/Kamper_1_wersja_42e70a83-5972-4b6e-aad6-e2debc229f74_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_dach_camper_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_dach_camper_normal.png",
+    "res://props/camper/Kamper_1_wersja_dach_camper_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_DrugiDluzszyBok_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_DrugiDluzszyBok_normal.png",
+    "res://props/camper/Kamper_1_wersja_DrugiDluzszyBok_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_drzwikamper_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_drzwikamper_normal.png",
+    "res://props/camper/Kamper_1_wersja_drzwikamper_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_Dymione szkło _ pył i zacieki.png",
+    "res://props/camper/Kamper_1_wersja_Len • splot i obszycia.png",
+    "res://props/camper/Kamper_1_wersja_NADWOZIEprot1_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_NADWOZIEprot1_normal.png",
+    "res://props/camper/Kamper_1_wersja_NADWOZIEprot1_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_42e70a83-5972-4b6e-aad6-e2debc229f74_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_42e70a83-5972-4b6e-aad6-e2debc229f74_normal.png",
+    "res://props/camper/Kamper_1_wersja_optimized_42e70a83-5972-4b6e-aad6-e2debc229f74_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_dach_camper_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_dach_camper_normal.png",
+    "res://props/camper/Kamper_1_wersja_optimized_dach_camper_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_DrugiDluzszyBok_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_DrugiDluzszyBok_normal.png",
+    "res://props/camper/Kamper_1_wersja_optimized_DrugiDluzszyBok_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_drzwikamper_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_drzwikamper_normal.png",
+    "res://props/camper/Kamper_1_wersja_optimized_drzwikamper_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_Dymione szkło _ pył i zacieki.png",
+    "res://props/camper/Kamper_1_wersja_optimized_Len - albedo.png",
+    "res://props/camper/Kamper_1_wersja_optimized_Len • splot i obszycia.png",
+    "res://props/camper/Kamper_1_wersja_optimized_NADWOZIEprot1_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_NADWOZIEprot1_normal.png",
+    "res://props/camper/Kamper_1_wersja_optimized_NADWOZIEprot1_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_przod_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_przod_normal.png",
+    "res://props/camper/Kamper_1_wersja_optimized_przod_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_samochod_terenowy_do_kampera_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_samochod_terenowy_do_kampera_normal.png",
+    "res://props/camper/Kamper_1_wersja_optimized_samochod_terenowy_do_kampera_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_schodki_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_schodki_normal.png",
+    "res://props/camper/Kamper_1_wersja_optimized_schodki_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_ScianaDrzwiWejsciowe_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_optimized_ScianaDrzwiWejsciowe_normal.png",
+    "res://props/camper/Kamper_1_wersja_optimized_ScianaDrzwiWejsciowe_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_przod_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_przod_normal.png",
+    "res://props/camper/Kamper_1_wersja_przod_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_samochod_terenowy_do_kampera_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_samochod_terenowy_do_kampera_normal.png",
+    "res://props/camper/Kamper_1_wersja_samochod_terenowy_do_kampera_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_schodki_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_schodki_normal.png",
+    "res://props/camper/Kamper_1_wersja_schodki_rm.jpg",
+    "res://props/camper/Kamper_1_wersja_ScianaDrzwiWejsciowe_basecolor.jpg",
+    "res://props/camper/Kamper_1_wersja_ScianaDrzwiWejsciowe_normal.png",
+    "res://props/camper/Kamper_1_wersja_ScianaDrzwiWejsciowe_rm.jpg",
+    "res://props/camper/porownanie/po/back.png",
+    "res://props/camper/porownanie/po/car.png",
+    "res://props/camper/porownanie/po/car2.png",
+    "res://props/camper/porownanie/po/cloth.png",
+    "res://props/camper/porownanie/po/door.png",
+    "res://props/camper/porownanie/po/inside.png",
+    "res://props/camper/porownanie/po/open.png",
+    "res://props/camper/porownanie/po/roof.png",
+    "res://props/camper/porownanie/po/start.png",
+    "res://props/camper/porownanie/po/steps.png",
+    "res://props/camper/porownanie/po/wheel.png",
+    "res://props/camper/porownanie/po/wheel2.png",
+    "res://props/camper/porownanie/po/window.png",
+    "res://props/camper/porownanie/przed/back.png",
+    "res://props/camper/porownanie/przed/car.png",
+    "res://props/camper/porownanie/przed/car2.png",
+    "res://props/camper/porownanie/przed/cloth.png",
+    "res://props/camper/porownanie/przed/door.png",
+    "res://props/camper/porownanie/przed/inside.png",
+    "res://props/camper/porownanie/przed/open.png",
+    "res://props/camper/porownanie/przed/roof.png",
+    "res://props/camper/porownanie/przed/start.png",
+    "res://props/camper/porownanie/przed/steps.png",
+    "res://props/camper/porownanie/przed/wheel.png",
+    "res://props/camper/porownanie/przed/wheel2.png",
+    "res://props/camper/porownanie/przed/window.png",
+    "res://props/camper_Camper_HighPoly(po_1_optymalizacji).glb_basecolor.jpg",
+    "res://props/camper_Camper_HighPoly(po_1_optymalizacji).glb_normal.jpg",
+    "res://props/camper_Camper_HighPoly(po_1_optymalizacji).glb_rm.png",
+    "res://props/camper_Camper_HighPoly.glb_basecolor.jpg",
+    "res://props/camper_Camper_HighPoly.glb_normal.png",
+    "res://props/camper_Camper_HighPoly.glb_rm.jpg"
+  ],
+  "archives": [
+    {
+      "path": "res://assets/krucze/bushes/shrub_01_2k.gltf.zip",
+      "files": [
+        "shrub_01_2k.gltf",
+        "textures/shrub_01_nor_gl_2k.jpg",
+        "textures/shrub_01_arm_2k.jpg",
+        "shrub_01.bin",
+        "textures/shrub_01_diff_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/details/bark_debris_01_2k.gltf.zip",
+      "files": [
+        "bark_debris_01_2k.gltf",
+        "textures/bark_debris_01_nor_gl_2k.jpg",
+        "textures/bark_debris_01_diff_2k.jpg",
+        "textures/bark_debris_01_arm_2k.jpg",
+        "bark_debris_01.bin"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/details/brown_mud_02_2k.zip",
+      "files": [
+        "brown_mud_02_2k.blend",
+        "brown_mud_02_2k.gltf",
+        "brown_mud_02.bin",
+        "textures/brown_mud_02_ao_2k.jpg",
+        "textures/brown_mud_02_diff_2k.jpg",
+        "textures/brown_mud_02_disp_2k.png",
+        "textures/brown_mud_02_nor_gl_2k.png",
+        "textures/brown_mud_02_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/details/floor_pebbles_01_2k.zip",
+      "files": [
+        "floor_pebbles_01_2k.blend",
+        "floor_pebbles_01_2k.gltf",
+        "floor_pebbles_01.bin",
+        "textures/floor_pebbles_01_ao_2k.jpg",
+        "textures/floor_pebbles_01_diff_2k.jpg",
+        "textures/floor_pebbles_01_disp_2k.png",
+        "textures/floor_pebbles_01_nor_gl_2k.png",
+        "textures/floor_pebbles_01_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/details/forest_leaves_02_2k.zip",
+      "files": [
+        "forest_leaves_02_2k.blend",
+        "forest_leaves_02_2k.gltf",
+        "forest_leaves_02.bin",
+        "textures/forest_leaves_02_ao_2k.jpg",
+        "textures/forest_leaves_02_diffuse_2k.jpg",
+        "textures/forest_leaves_02_disp_2k.png",
+        "textures/forest_leaves_02_nor_gl_2k.png",
+        "textures/forest_leaves_02_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/details/leaves_forest_ground_2k.zip",
+      "files": [
+        "leaves_forest_ground_2k.blend",
+        "leaves_forest_ground_2k.gltf",
+        "leaves_forest_ground.bin",
+        "textures/leaves_forest_ground_ao_2k.jpg",
+        "textures/leaves_forest_ground_diff_2k.jpg",
+        "textures/leaves_forest_ground_disp_2k.png",
+        "textures/leaves_forest_ground_nor_gl_2k.png",
+        "textures/leaves_forest_ground_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/details/moss_wood_2k.zip",
+      "files": [
+        "moss_wood_2k.blend",
+        "moss_wood_2k.gltf",
+        "moss_wood.bin",
+        "textures/moss_wood_ao_2k.jpg",
+        "textures/moss_wood_diff_2k.jpg",
+        "textures/moss_wood_disp_2k.png",
+        "textures/moss_wood_nor_gl_2k.png",
+        "textures/moss_wood_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/details/mud_forest_2k.zip",
+      "files": [
+        "mud_forest_2k.blend",
+        "mud_forest_2k.gltf",
+        "mud_forest.bin",
+        "textures/mud_forest_ao_2k.jpg",
+        "textures/mud_forest_diff_2k.jpg",
+        "textures/mud_forest_disp_2k.png",
+        "textures/mud_forest_nor_gl_2k.png",
+        "textures/mud_forest_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/details/tree_bark_03_2k.zip",
+      "files": [
+        "tree_bark_03_2k.blend",
+        "tree_bark_03_2k.gltf",
+        "tree_bark_03.bin",
+        "textures/tree_bark_03_ao_2k.jpg",
+        "textures/tree_bark_03_diff_2k.jpg",
+        "textures/tree_bark_03_disp_2k.png",
+        "textures/tree_bark_03_nor_gl_2k.png",
+        "textures/tree_bark_03_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/details/weed_plant_02_2k.gltf.zip",
+      "files": [
+        "weed_plant_02_2k.gltf",
+        "textures/weed_plant_02_nor_gl_2k.jpg",
+        "textures/weed_plant_02_arm_2k.jpg",
+        "textures/weed_plant_02_diff_2k.jpg",
+        "weed_plant_02.bin"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/models/grass_medium_01_2k.gltf.zip",
+      "files": [
+        "grass_medium_01_2k.gltf",
+        "textures/grass_medium_01_nor_gl_2k.jpg",
+        "textures/grass_medium_01_diff_2k.jpg",
+        "textures/grass_medium_01_arm_2k.jpg",
+        "grass_medium_01.bin"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/models/root_cluster_01_2k.gltf.zip",
+      "files": [
+        "root_cluster_01_2k.gltf",
+        "textures/root_cluster_01_nor_gl_2k.jpg",
+        "textures/root_cluster_01_arm_2k.jpg",
+        "textures/root_cluster_01_diff_2k.jpg",
+        "root_cluster_01.bin"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/models/shrub_04_2k.gltf.zip",
+      "files": [
+        "shrub_04_2k.gltf",
+        "textures/shrub_04_arm_2k.jpg",
+        "shrub_04.bin",
+        "textures/shrub_04_nor_gl_2k.jpg",
+        "textures/shrub_04_diff_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/models/tree_small_02_2k.gltf.zip",
+      "files": [
+        "tree_small_02_2k.gltf",
+        "textures/tree_small_02_branch_nor_gl_2k.jpg",
+        "textures/tree_small_02_branch_diff_2k.jpg",
+        "textures/tree_small_02_branch_arm_2k.jpg",
+        "textures/tree_small_02_leaves_nor_gl_2k.jpg",
+        "textures/tree_small_02_leaves_diff_2k.jpg",
+        "textures/tree_small_02_leaves_arm_2k.jpg",
+        "textures/tree_small_02_nor_gl_2k.jpg",
+        "textures/tree_small_02_diff_2k.jpg",
+        "textures/tree_small_02_arm_2k.jpg",
+        "tree_small_02.bin"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/forest_floor_2k.zip",
+      "files": [
+        "forest_floor_2k.blend",
+        "forest_floor_2k.gltf",
+        "forest_floor.bin",
+        "textures/forest_floor_ao_2k.jpg",
+        "textures/forest_floor_diff_2k.jpg",
+        "textures/forest_floor_disp_2k.png",
+        "textures/forest_floor_nor_gl_2k.png",
+        "textures/forest_floor_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/forest_ground_04_2k.zip",
+      "files": [
+        "forest_ground_04_2k.blend",
+        "forest_ground_04_2k.gltf",
+        "forest_ground_04.bin",
+        "textures/forest_ground_04_ao_2k.jpg",
+        "textures/forest_ground_04_diff_2k.jpg",
+        "textures/forest_ground_04_disp_2k.png",
+        "textures/forest_ground_04_nor_gl_2k.png",
+        "textures/forest_ground_04_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/forest_ground_06_2k.zip",
+      "files": [
+        "forest_ground_06_2k.blend",
+        "forest_ground_06_2k.gltf",
+        "forest_ground_06.bin",
+        "textures/forest_ground_06_ao_2k.jpg",
+        "textures/forest_ground_06_diff_2k.jpg",
+        "textures/forest_ground_06_disp_2k.png",
+        "textures/forest_ground_06_nor_gl_2k.png",
+        "textures/forest_ground_06_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/forrest_ground_03_2k.zip",
+      "files": [
+        "forrest_ground_03_2k.blend",
+        "forrest_ground_03_2k.gltf",
+        "forrest_ground_03.bin",
+        "textures/forrest_ground_03_ao_2k.jpg",
+        "textures/forrest_ground_03_diff_2k.jpg",
+        "textures/forrest_ground_03_disp_2k.png",
+        "textures/forrest_ground_03_rough_2k.jpg",
+        "textures/forrest_ground_03_nor_gl_2k.png"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/forest/textures/river_small_rocks_2k.zip",
+      "files": [
+        "river_small_rocks_2k.blend",
+        "river_small_rocks_2k.gltf",
+        "river_small_rocks.bin",
+        "textures/river_small_rocks_ao_2k.jpg",
+        "textures/river_small_rocks_diff_2k.jpg",
+        "textures/river_small_rocks_disp_2k.png",
+        "textures/river_small_rocks_nor_gl_2k.png",
+        "textures/river_small_rocks_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/wood/rough_wood_2k.zip",
+      "files": [
+        "rough_wood_2k.blend",
+        "rough_wood_2k.gltf",
+        "rough_wood.bin",
+        "textures/rough_wood_ao_2k.jpg",
+        "textures/rough_wood_diff_2k.jpg",
+        "textures/rough_wood_disp_2k.png",
+        "textures/rough_wood_nor_gl_2k.png",
+        "textures/rough_wood_rough_2k.jpg"
+      ]
+    },
+    {
+      "path": "res://assets/krucze/wood/weathered_planks_2k.zip",
+      "files": [
+        "weathered_planks_2k.blend",
+        "weathered_planks_2k.gltf",
+        "weathered_planks.bin",
+        "textures/weathered_planks_ao_2k.jpg",
+        "textures/weathered_planks_diff_2k.jpg",
+        "textures/weathered_planks_disp_2k.png",
+        "textures/weathered_planks_nor_gl_2k.png",
+        "textures/weathered_planks_rough_2k.jpg"
+      ]
+    }
+  ],
+  "active_instances": {
+    "bent": 106704,
+    "birch1": 510,
+    "birch2": 549,
+    "birch3": 505,
+    "birch4": 481,
+    "birch5": 482,
+    "bracken": 30355,
+    "brush": 19464,
+    "erratic": 134,
+    "fallen": 74,
+    "fern": 101567,
+    "granite": 722,
+    "grass": 129241,
+    "heath": 13967,
+    "log": 96,
+    "moss": 137899,
+    "pebble": 65293,
+    "pine_big_1": 630,
+    "pine_big_2": 3705,
+    "pine_big_3": 615,
+    "pine_large_1": 3405,
+    "pine_large_2": 322,
+    "pine_medium_1": 1005,
+    "pine_small_1": 339,
+    "pinebush": 13261,
+    "reeds": 10023,
+    "roots": 52,
+    "seedling": 10379,
+    "shrub": 13769,
+    "slate": 104240,
+    "snag": 501,
+    "spruce_broken": 773,
+    "spruce_dense": 4192,
+    "spruce_old": 5357,
+    "spruce_young": 465,
+    "stump": 343,
+    "stump2": 250,
+    "surface_root": 407,
+    "sward": 158520,
+    "tuft": 632664,
+    "twigs": 55640,
+    "willow": 256
+  },
+  "lod_meshes": [
+    {
+      "mesh": "birch1",
+      "tier": "near",
+      "triangles": "9463",
+      "surfaces": "2",
+      "minXYZ": "(-1.879329, 0.0, -3.76388)",
+      "sizeXYZ": "(5.48249, 11.85204, 7.467381)",
+      "radius": "0.210"
+    },
+    {
+      "mesh": "birch1",
+      "tier": "mid",
+      "triangles": "3440",
+      "surfaces": "2",
+      "minXYZ": "(-1.572109, 0.0, -3.195499)",
+      "sizeXYZ": "(5.175272, 10.78034, 6.899)",
+      "radius": "0.210"
+    },
+    {
+      "mesh": "birch2",
+      "tier": "near",
+      "triangles": "7641",
+      "surfaces": "2",
+      "minXYZ": "(-1.705267, 0.0, -3.330542)",
+      "sizeXYZ": "(5.24082, 11.78866, 6.404241)",
+      "radius": "0.214"
+    },
+    {
+      "mesh": "birch2",
+      "tier": "mid",
+      "triangles": "2819",
+      "surfaces": "2",
+      "minXYZ": "(-1.705265, 0.0, -3.330542)",
+      "sizeXYZ": "(5.240818, 11.65936, 5.774022)",
+      "radius": "0.214"
+    },
+    {
+      "mesh": "birch3",
+      "tier": "near",
+      "triangles": "14591",
+      "surfaces": "2",
+      "minXYZ": "(-4.404942, -0.038511, -4.379635)",
+      "sizeXYZ": "(7.88523, 12.17611, 7.40086)",
+      "radius": "0.243"
+    },
+    {
+      "mesh": "birch3",
+      "tier": "mid",
+      "triangles": "6470",
+      "surfaces": "2",
+      "minXYZ": "(-4.401981, -0.038511, -4.379635)",
+      "sizeXYZ": "(7.87455, 12.17611, 7.287379)",
+      "radius": "0.243"
+    },
+    {
+      "mesh": "birch4",
+      "tier": "near",
+      "triangles": "20465",
+      "surfaces": "2",
+      "minXYZ": "(-5.517751, -0.424996, -6.042565)",
+      "sizeXYZ": "(9.49357, 13.5359, 10.02098)",
+      "radius": "0.290"
+    },
+    {
+      "mesh": "birch4",
+      "tier": "mid",
+      "triangles": "7835",
+      "surfaces": "2",
+      "minXYZ": "(-5.517754, -0.424996, -6.042565)",
+      "sizeXYZ": "(9.49357, 13.5359, 9.05164)",
+      "radius": "0.290"
+    },
+    {
+      "mesh": "birch5",
+      "tier": "near",
+      "triangles": "14120",
+      "surfaces": "2",
+      "minXYZ": "(-4.548453, 0.0, -7.646704)",
+      "sizeXYZ": "(10.48908, 11.59655, 12.56521)",
+      "radius": "0.370"
+    },
+    {
+      "mesh": "birch5",
+      "tier": "mid",
+      "triangles": "5756",
+      "surfaces": "2",
+      "minXYZ": "(-4.330547, 0.0, -7.646704)",
+      "sizeXYZ": "(10.27117, 10.85685, 12.56121)",
+      "radius": "0.370"
+    },
+    {
+      "mesh": "pine_big_1",
+      "tier": "near",
+      "triangles": "4502",
+      "surfaces": "2",
+      "minXYZ": "(-3.70657, -0.52, -4.059302)",
+      "sizeXYZ": "(7.457081, 16.88736, 8.373953)",
+      "radius": "0.240"
+    },
+    {
+      "mesh": "pine_big_1",
+      "tier": "mid",
+      "triangles": "1389",
+      "surfaces": "2",
+      "minXYZ": "(-3.553986, -0.52, -3.889893)",
+      "sizeXYZ": "(7.315468, 16.88736, 8.19685)",
+      "radius": "0.240"
+    },
+    {
+      "mesh": "pine_big_2",
+      "tier": "near",
+      "triangles": "4793",
+      "surfaces": "2",
+      "minXYZ": "(-3.824669, -0.52, -4.674714)",
+      "sizeXYZ": "(9.314888, 16.1916, 8.475383)",
+      "radius": "0.240"
+    },
+    {
+      "mesh": "pine_big_2",
+      "tier": "mid",
+      "triangles": "1391",
+      "surfaces": "2",
+      "minXYZ": "(-3.769516, -0.52, -4.471882)",
+      "sizeXYZ": "(9.123825, 16.19159, 8.19841)",
+      "radius": "0.240"
+    },
+    {
+      "mesh": "pine_big_3",
+      "tier": "near",
+      "triangles": "5485",
+      "surfaces": "2",
+      "minXYZ": "(-4.238045, -0.52, -4.246532)",
+      "sizeXYZ": "(8.845886, 19.56786, 8.363884)",
+      "radius": "0.240"
+    },
+    {
+      "mesh": "pine_big_3",
+      "tier": "mid",
+      "triangles": "1693",
+      "surfaces": "2",
+      "minXYZ": "(-4.135262, -0.52, -4.274555)",
+      "sizeXYZ": "(8.693893, 19.61664, 8.168751)",
+      "radius": "0.240"
+    },
+    {
+      "mesh": "pine_large_1",
+      "tier": "near",
+      "triangles": "11844",
+      "surfaces": "2",
+      "minXYZ": "(-9.250679, -0.52, -8.112514)",
+      "sizeXYZ": "(17.36911, 31.81381, 15.55761)",
+      "radius": "0.390"
+    },
+    {
+      "mesh": "pine_large_1",
+      "tier": "mid",
+      "triangles": "3176",
+      "surfaces": "2",
+      "minXYZ": "(-9.163715, -0.52, -8.056942)",
+      "sizeXYZ": "(17.1171, 31.81381, 15.45239)",
+      "radius": "0.390"
+    },
+    {
+      "mesh": "pine_large_2",
+      "tier": "near",
+      "triangles": "11710",
+      "surfaces": "2",
+      "minXYZ": "(-7.988895, -0.52, -7.052249)",
+      "sizeXYZ": "(16.41167, 31.58851, 16.11478)",
+      "radius": "0.390"
+    },
+    {
+      "mesh": "pine_large_2",
+      "tier": "mid",
+      "triangles": "3042",
+      "surfaces": "2",
+      "minXYZ": "(-7.792208, -0.52, -7.148777)",
+      "sizeXYZ": "(16.20098, 31.58851, 15.99061)",
+      "radius": "0.390"
+    },
+    {
+      "mesh": "pine_medium_1",
+      "tier": "near",
+      "triangles": "4425",
+      "surfaces": "2",
+      "minXYZ": "(-2.664291, -0.52, -2.793734)",
+      "sizeXYZ": "(6.626617, 13.92478, 5.570652)",
+      "radius": "0.115"
+    },
+    {
+      "mesh": "pine_medium_1",
+      "tier": "mid",
+      "triangles": "1253",
+      "surfaces": "2",
+      "minXYZ": "(-2.562668, -0.52, -2.607147)",
+      "sizeXYZ": "(6.379608, 13.92478, 5.438797)",
+      "radius": "0.115"
+    },
+    {
+      "mesh": "pine_small_1",
+      "tier": "near",
+      "triangles": "2136",
+      "surfaces": "2",
+      "minXYZ": "(-1.906334, 0.0, -1.495736)",
+      "sizeXYZ": "(3.061516, 4.352841, 3.214784)",
+      "radius": "0.065"
+    },
+    {
+      "mesh": "pine_small_1",
+      "tier": "mid",
+      "triangles": "847",
+      "surfaces": "2",
+      "minXYZ": "(-1.899132, 0.0, -1.490383)",
+      "sizeXYZ": "(3.019188, 4.352664, 3.211147)",
+      "radius": "0.065"
+    },
+    {
+      "mesh": "seedling",
+      "tier": "near",
+      "triangles": "587",
+      "surfaces": "2",
+      "minXYZ": "(-0.743622, 0.0, -0.563399)",
+      "sizeXYZ": "(1.487228, 1.538749, 1.126798)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "spruce_broken",
+      "tier": "near",
+      "triangles": "19025",
+      "surfaces": "6",
+      "minXYZ": "(-1.516853, 0.0, -2.137944)",
+      "sizeXYZ": "(3.877324, 13.30016, 4.317635)",
+      "radius": "0.154"
+    },
+    {
+      "mesh": "spruce_broken",
+      "tier": "mid",
+      "triangles": "4497",
+      "surfaces": "5",
+      "minXYZ": "(-1.549189, 0.0, -2.159889)",
+      "sizeXYZ": "(3.963065, 13.85544, 4.376364)",
+      "radius": "0.154"
+    },
+    {
+      "mesh": "snag",
+      "tier": "near",
+      "triangles": "8875",
+      "surfaces": "4",
+      "minXYZ": "(-1.296181, 0.0, -1.671091)",
+      "sizeXYZ": "(3.24112, 12.7507, 3.343183)",
+      "radius": "0.157"
+    },
+    {
+      "mesh": "snag",
+      "tier": "mid",
+      "triangles": "1797",
+      "surfaces": "4",
+      "minXYZ": "(-1.249878, 0.0, -1.666982)",
+      "sizeXYZ": "(3.098466, 12.76617, 3.341249)",
+      "radius": "0.157"
+    },
+    {
+      "mesh": "spruce_old",
+      "tier": "near",
+      "triangles": "22082",
+      "surfaces": "7",
+      "minXYZ": "(-2.095091, 0.0, -1.857576)",
+      "sizeXYZ": "(4.119061, 27.01481, 3.694798)",
+      "radius": "0.274"
+    },
+    {
+      "mesh": "spruce_old",
+      "tier": "mid",
+      "triangles": "4980",
+      "surfaces": "6",
+      "minXYZ": "(-1.949043, 0.0, -2.393564)",
+      "sizeXYZ": "(4.388383, 27.1994, 4.753055)",
+      "radius": "0.274"
+    },
+    {
+      "mesh": "spruce_young",
+      "tier": "near",
+      "triangles": "17902",
+      "surfaces": "7",
+      "minXYZ": "(-1.420667, -0.093766, -1.612355)",
+      "sizeXYZ": "(2.877288, 5.589321, 3.005968)",
+      "radius": "0.042"
+    },
+    {
+      "mesh": "spruce_young",
+      "tier": "mid",
+      "triangles": "4544",
+      "surfaces": "6",
+      "minXYZ": "(-1.450216, -0.130344, -1.54797)",
+      "sizeXYZ": "(3.020301, 5.761077, 2.955285)",
+      "radius": "0.042"
+    },
+    {
+      "mesh": "spruce_dense",
+      "tier": "near",
+      "triangles": "19563",
+      "surfaces": "6",
+      "minXYZ": "(-1.548525, 0.0, -1.390799)",
+      "sizeXYZ": "(2.772161, 6.650314, 2.830577)",
+      "radius": "0.069"
+    },
+    {
+      "mesh": "spruce_dense",
+      "tier": "mid",
+      "triangles": "4568",
+      "surfaces": "5",
+      "minXYZ": "(-1.627585, 0.0, -1.331554)",
+      "sizeXYZ": "(2.917002, 6.775492, 2.839404)",
+      "radius": "0.069"
+    },
+    {
+      "mesh": "willow",
+      "tier": "near",
+      "triangles": "22000",
+      "surfaces": "3",
+      "minXYZ": "(-1.3033, 0.0, -1.387538)",
+      "sizeXYZ": "(2.963535, 4.603326, 4.217961)",
+      "radius": "0.090"
+    },
+    {
+      "mesh": "willow",
+      "tier": "mid",
+      "triangles": "5200",
+      "surfaces": "3",
+      "minXYZ": "(-1.287405, 0.0, -1.39641)",
+      "sizeXYZ": "(2.906008, 4.592935, 4.187063)",
+      "radius": "0.090"
+    },
+    {
+      "mesh": "grass",
+      "tier": "near",
+      "triangles": "159",
+      "surfaces": "1",
+      "minXYZ": "(-0.079821, 0.0, -0.078054)",
+      "sizeXYZ": "(0.159641, 0.139703, 0.156108)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "bent",
+      "tier": "near",
+      "triangles": "90",
+      "surfaces": "1",
+      "minXYZ": "(-0.076401, 0.0, -0.079208)",
+      "sizeXYZ": "(0.152803, 0.321554, 0.158417)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "roots",
+      "tier": "near",
+      "triangles": "3699",
+      "surfaces": "1",
+      "minXYZ": "(-2.062263, 0.0, -1.341066)",
+      "sizeXYZ": "(4.124527, 1.504626, 2.682132)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "heath",
+      "tier": "near",
+      "triangles": "1300",
+      "surfaces": "1",
+      "minXYZ": "(-0.288669, 0.0, -0.071397)",
+      "sizeXYZ": "(0.577337, 0.221097, 0.142795)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "pinebush",
+      "tier": "near",
+      "triangles": "352",
+      "surfaces": "1",
+      "minXYZ": "(-0.358502, 0.0, -0.364469)",
+      "sizeXYZ": "(0.717004, 0.676514, 0.728938)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "tuft",
+      "tier": "near",
+      "triangles": "90",
+      "surfaces": "1",
+      "minXYZ": "(-0.283138, 0.0, -0.26643)",
+      "sizeXYZ": "(0.566277, 0.407669, 0.53286)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "reeds",
+      "tier": "near",
+      "triangles": "150",
+      "surfaces": "1",
+      "minXYZ": "(-1.840169, 0.0, -1.715673)",
+      "sizeXYZ": "(3.680338, 2.087901, 3.431345)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "moss",
+      "tier": "near",
+      "triangles": "24",
+      "surfaces": "1",
+      "minXYZ": "(-0.00909, 0.0, -0.007002)",
+      "sizeXYZ": "(0.01818, 0.027747, 0.014003)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "fern",
+      "tier": "near",
+      "triangles": "245",
+      "surfaces": "1",
+      "minXYZ": "(-0.277361, 0.0, -0.306615)",
+      "sizeXYZ": "(0.554722, 0.286672, 0.61323)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "bracken",
+      "tier": "near",
+      "triangles": "549",
+      "surfaces": "1",
+      "minXYZ": "(-0.494864, 0.0, -0.443763)",
+      "sizeXYZ": "(0.989729, 0.434046, 0.887526)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "shrub",
+      "tier": "near",
+      "triangles": "920",
+      "surfaces": "1",
+      "minXYZ": "(-0.536821, 0.0, -0.548992)",
+      "sizeXYZ": "(1.073643, 1.227322, 1.097984)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "brush",
+      "tier": "near",
+      "triangles": "720",
+      "surfaces": "1",
+      "minXYZ": "(-0.092152, 0.0, -0.06128)",
+      "sizeXYZ": "(0.184303, 0.352507, 0.12256)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "log",
+      "tier": "near",
+      "triangles": "1798",
+      "surfaces": "1",
+      "minXYZ": "(-1.524076, 0.0, -0.136611)",
+      "sizeXYZ": "(3.048152, 0.291365, 0.273222)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "pebble",
+      "tier": "near",
+      "triangles": "70",
+      "surfaces": "1",
+      "minXYZ": "(-0.083677, 0.0, -0.156637)",
+      "sizeXYZ": "(0.167354, 0.142943, 0.313275)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "slate",
+      "tier": "near",
+      "triangles": "150",
+      "surfaces": "1",
+      "minXYZ": "(-0.036853, 0.0, -0.072667)",
+      "sizeXYZ": "(0.073707, 0.031187, 0.145335)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "erratic",
+      "tier": "near",
+      "triangles": "1250",
+      "surfaces": "1",
+      "minXYZ": "(-1.115459, 0.0, -1.695178)",
+      "sizeXYZ": "(2.230917, 1.482895, 3.390355)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "granite",
+      "tier": "near",
+      "triangles": "1349",
+      "surfaces": "1",
+      "minXYZ": "(-0.605698, 0.0, -0.489739)",
+      "sizeXYZ": "(1.211395, 0.520809, 0.979478)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "fallen",
+      "tier": "near",
+      "triangles": "2849",
+      "surfaces": "1",
+      "minXYZ": "(-2.025736, 0.0, -0.523271)",
+      "sizeXYZ": "(4.051471, 1.05645, 1.046541)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "surface_root",
+      "tier": "near",
+      "triangles": "898",
+      "surfaces": "1",
+      "minXYZ": "(-0.815096, 0.0, -0.495992)",
+      "sizeXYZ": "(1.630192, 0.143805, 0.991984)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "stump",
+      "tier": "near",
+      "triangles": "1748",
+      "surfaces": "1",
+      "minXYZ": "(-0.712301, 0.0, -0.794958)",
+      "sizeXYZ": "(1.424603, 0.573605, 1.589916)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "stump2",
+      "tier": "near",
+      "triangles": "1900",
+      "surfaces": "1",
+      "minXYZ": "(-0.761639, 0.0, -0.696603)",
+      "sizeXYZ": "(1.523279, 0.520909, 1.393207)",
+      "radius": "0.000"
+    },
+    {
+      "mesh": "twigs",
+      "tier": "near",
+      "triangles": "339",
+      "surfaces": "1",
+      "minXYZ": "(-0.159495, 0.0, -0.648304)",
+      "sizeXYZ": "(0.318989, 0.326834, 1.296608)",
+      "radius": "0.000"
+    }
+  ],
+  "sites": {
+    "coordinates": "Godot [X,Y,Z] in m, -Z north, size [X,Z], aligned to axes",
+    "sites": [
+      {
+        "id": "P0",
+        "name": "Kamper",
+        "center": [
+          -135.0,
+          22.24633026123047,
+          134.0
+        ],
+        "radii_m": [
+          22.0,
+          18.0
+        ]
+      },
+      {
+        "id": "P1",
+        "name": "Wieża",
+        "center": [
+          -290.0,
+          138.0865936279297,
+          -286.0
+        ],
+        "radii_m": [
+          15.0,
+          13.0
+        ],
+        "pad": {
+          "center": [
+            -298.0,
+            137.81230817522322,
+            -286.0
+          ],
+          "size_m": [
+            7,
+            7
+          ]
+        }
+      },
+      {
+        "id": "P2",
+        "name": "Pomost",
+        "center": [
+          -40.0,
+          7.465358257293701,
+          10.0
+        ],
+        "radii_m": [
+          8.0,
+          7.0
+        ]
+      },
+      {
+        "id": "P3",
+        "name": "Tartak",
+        "center": [
+          397.0,
+          14.067374229431152,
+          -96.0
+        ],
+        "radii_m": [
+          44.0,
+          31.0
+        ],
+        "pad": {
+          "center": [
+            375.0,
+            10.698682615492078,
+            -107.0
+          ],
+          "size_m": [
+            26,
+            14
+          ]
+        }
+      },
+      {
+        "id": "P4",
+        "name": "Leśniczówka",
+        "center": [
+          -232.0,
+          52.57023239135742,
+          -73.0
+        ],
+        "radii_m": [
+          27.0,
+          23.0
+        ],
+        "pad": {
+          "center": [
+            -216.0,
+            48.845835530859794,
+            -67.0
+          ],
+          "size_m": [
+            12,
+            8
+          ]
+        }
+      },
+      {
+        "id": "P5",
+        "name": "Kładki",
+        "center": [
+          -250.0,
+          9.049938201904297,
+          320.0
+        ],
+        "radii_m": [
+          7.0,
+          6.0
+        ]
+      },
+      {
+        "id": "P6",
+        "name": "Obozowisko",
+        "center": [
+          71.0,
+          13.786908149719238,
+          -354.0
+        ],
+        "radii_m": [
+          17.0,
+          15.0
+        ],
+        "pad": {
+          "center": [
+            61.0,
+            13.870931277199396,
+            -357.0
+          ],
+          "size_m": [
+            8,
+            6
+          ]
+        }
+      },
+      {
+        "id": "P7",
+        "name": "Rozdzielnia",
+        "center": [
+          223.0,
+          20.151092529296875,
+          225.0
+        ],
+        "radii_m": [
+          15.0,
+          13.0
+        ],
+        "pad": {
+          "center": [
+            222.0,
+            20.61501487853035,
+            234.0
+          ],
+          "size_m": [
+            8,
+            6
+          ]
+        }
+      }
+    ],
+    "camp_apron": {
+      "center": [
+        -141.0,
+        22.252857208251953,
+        138.0
+      ],
+      "radius_m": 2.4
+    }
+  }
+}

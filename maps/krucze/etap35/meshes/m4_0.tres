@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/krucze/etap35/surface.gdshader" id="1_afa7d"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap35/meshes/a7d8573dc60ed977.res" id="2_pftyk"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap35/meshes/2b5f79431ebdfc7a.res" id="3_bdcfk"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap35/meshes/3f6ab082adbc93d5.res" id="4_nipqw"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_afa7d")
+shader_parameter/diffuse_map = ExtResource("4_nipqw")
+shader_parameter/bump = ExtResource("3_bdcfk")
+shader_parameter/tint = Vector3(0.8, 0.77, 0.71)
+shader_parameter/root_length = 0.55
+shader_parameter/arm = ExtResource("2_pftyk")
