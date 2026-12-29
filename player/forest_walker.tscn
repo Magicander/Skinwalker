@@ -18,4 +18,4 @@ shape = SubResource("CapsuleShape3D_body")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.58, 0)
 current = true
 fov = 75.0
-far = 110.0
+far = 280.0

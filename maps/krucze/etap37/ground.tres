@@ -1,36 +1,45 @@
-[gd_resource type="Terrain3DMaterial" format=3]
+[gd_resource type="Terrain3DMaterial" format=3 uid="uid://dhldbs1wcrpsw"]
 
-[ext_resource type="Shader" path="res://maps/krucze/etap37/terrain.gdshader" id="1"]
+[ext_resource type="Shader" uid="uid://dev6aexe8xrng" path="res://maps/krucze/etap37/terrain.gdshader" id="1"]
 [ext_resource type="Texture2D" path="res://maps/krucze/roads/index.res" id="2"]
 [ext_resource type="Texture2D" path="res://maps/krucze/roads/corridors.res" id="3"]
 [ext_resource type="Texture2D" path="res://maps/krucze/roads/grain.res" id="4"]
-
 [ext_resource type="Texture2D" path="res://maps/krucze/etap37/meshes/patch.res" id="patch"]
-[ext_resource type="Texture2D" path="res://maps/krucze/etap37/meshes/soil.res" id="soil"]
 [ext_resource type="Texture2D" path="res://maps/krucze/etap37/meshes/relief.res" id="relief"]
+[ext_resource type="Texture2D" path="res://maps/krucze/etap37/meshes/soil.res" id="soil"]
 
 [resource]
 _shader_parameters = {
-&"root_patch": ExtResource("patch"),
-&"root_soil": ExtResource("soil"),
-&"root_relief": ExtResource("relief"),
-&"road_index": ExtResource("2"),
-&"road_atlas": ExtResource("3"),
-&"road_noise": ExtResource("4"),
-&"ground_level": 18.0,
-&"region_blend": 0.75,
+&"bias_distance": null,
 &"blend_sharpness": 0.085,
+&"depth_blur": null,
 &"distant_normal_scale": 1.15,
-&"world_noise_scale": 17.0,
+&"flat_terrain_normals": null,
+&"general_uniforms": null,
+&"ground_level": 18.0,
+&"krucze": null,
+&"mipmap_bias": null,
+&"mipmaps": null,
+&"private": null,
+&"region_blend": 0.75,
+&"road_atlas": ExtResource("3"),
+&"road_index": ExtResource("2"),
+&"road_noise": ExtResource("4"),
+&"road_ranges": null,
+&"root_patch": ExtResource("patch"),
+&"root_relief": ExtResource("relief"),
+&"root_soil": ExtResource("soil"),
+&"world_background_noise": null,
+&"world_noise_fragment_normals": null,
 &"world_noise_height": 8.0,
+&"world_noise_lod_distance": 1450.0,
 &"world_noise_max_octaves": 4,
 &"world_noise_min_octaves": 2,
-&"world_noise_lod_distance": 1450.0
+&"world_noise_offset": null,
+&"world_noise_scale": 17.0
 }
 world_background = 2
-texture_filtering = 0
-auto_shader_enabled = false
 projection_enabled = true
 max_regions = 64
-shader_override = ExtResource("1")
 shader_override_enabled = true
+shader_override = ExtResource("1")

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Skinwalker"
-run/main_scene="res://maps/forest.tscn"
+run/main_scene="res://maps/krucze/jezioro_krucze.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -28,7 +28,7 @@ window/stretch/aspect="expand"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godot_mcp/plugin.cfg", "res://addons/terrain_3d/plugin.cfg")
+enabled=PackedStringArray("res://addons/godot_mcp/plugin.cfg", "res://addons/terrain_3d/plugin.cfg", "res://addons/forest_points/plugin.cfg")
 
 [physics]
 

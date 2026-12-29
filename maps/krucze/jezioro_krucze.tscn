@@ -21,6 +21,7 @@
 
 [ext_resource type="Script" path="res://maps/krucze/etap40/music.gd" id="music"]
 [ext_resource type="Script" path="res://maps/krucze/etap40/menu.gd" id="menu"]
+[ext_resource type="Script" path="res://maps/krucze/sheep_pasture.gd" id="sheep"]
 [ext_resource type="Script" path="res://maps/krucze/etap40/lamp.gd" id="lamp"]
 [ext_resource type="AudioStream" path="res://audio/back_drop-dark-ambient-background-music-shadows-of-the-silent-forest-244008.mp3" id="track0"]
 [ext_resource type="AudioStream" path="res://audio/samuelfjohanns-darker-ambient-in-scandinavian-forest-190400.mp3" id="track1"]
@@ -160,3 +161,6 @@ tracks = Array[AudioStream]([ExtResource("track0"), ExtResource("track1"), ExtRe
 
 [node name="Settings" type="CanvasLayer" parent="."]
 script = ExtResource("menu")
+
+[node name="Pasture" type="Node3D" parent="."]
+script = ExtResource("sheep")

@@ -6,3 +6,6 @@ maps/krucze/.build*/
 maps/krucze/raport/
 Krucze_Etap*.zip
 __pycache__/
+addons/terrain_3d/bin/~*
+*.TMP
+addons/godot_mcp/cache/
